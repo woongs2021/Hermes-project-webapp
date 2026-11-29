@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T01:07:10.000Z",
+  "generatedAt": "2026-11-29T01:09:46Z",
   "sourcePolicy": "공개된 공식 회사·디자인 조직 페이지를 우선 사용한 디자인 중심 회사 레이더다. 순위는 기업 규모 순위가 아니라 Chris의 Design DNA·브랜드 시스템·UX/Product·디자인 리더십 학습 적합도를 기준으로 한 초기 큐레이션이다.",
   "items": [
     {
@@ -501,6 +501,46 @@
         "Identity",
         "Digital experience",
         "Cultural branding"
+      ]
+    },
+    {
+      "id": "kr-sandoll",
+      "priorityRank": 27,
+      "name": "Sandoll",
+      "scope": "Korea",
+      "country": "South Korea",
+      "companyType": "type_design_company",
+      "companyTypeKo": "타이포그래피·폰트 디자인 기업",
+      "designFocusKo": "한글과 다국어 서체를 설계하고, 산돌구름을 통해 폰트 탐색·라이선스·사용 경험까지 연결하는 디자인 중심 기업이다.",
+      "whyNowKo": "AI 시대의 인터페이스 품질에서 읽기성·문자 체계·브랜드 보이스를 제품 경험으로 다루는 기준을 살펴보기 좋다.",
+      "rankRationaleKo": "한글 타이포그래피를 독립된 디자인 자산이자 디지털 서비스 경험으로 연결하는 학습 축이다.",
+      "officialUrl": "https://www.sandoll.co.kr/",
+      "evidenceUrl": "https://www.sandollcloud.com/font",
+      "tags": [
+        "Typography",
+        "Korean type",
+        "Font platform",
+        "Design systems"
+      ]
+    },
+    {
+      "id": "global-dixon-baxi",
+      "priorityRank": 28,
+      "name": "DixonBaxi",
+      "scope": "Global",
+      "country": "United Kingdom",
+      "companyType": "design_consultancy",
+      "companyTypeKo": "브랜드 컨설팅·디자인 에이전시",
+      "designFocusKo": "런던 기반의 독립 글로벌 브랜드 에이전시로, 확장 가능한 브랜드 아이덴티티와 표현 체계, 브랜드 경험을 설계한다.",
+      "whyNowKo": "공식 프로젝트에서 엔터테인먼트·스포츠·테크 맥락을 가로지르며 하나의 아이덴티티를 시스템으로 확장하는 방식을 관찰할 수 있다.",
+      "rankRationaleKo": "브랜드 전략과 높은 시각 실행력을 함께 검토할 수 있는 해외 독립 에이전시 비교축이다.",
+      "officialUrl": "https://www.dixonbaxi.com/",
+      "evidenceUrl": "https://www.dixonbaxi.com/work",
+      "tags": [
+        "Brand strategy",
+        "Identity systems",
+        "Brand experience",
+        "Independent agency"
       ]
     }
   ]
