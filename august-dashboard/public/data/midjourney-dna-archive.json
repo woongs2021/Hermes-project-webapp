@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-14T00:00:00.000Z",
+  "generatedAt": "2026-11-29T05:12:50.000Z",
   "sourcePolicy": "Public-safe manually supplied Midjourney outputs selected by Chris for Design DNA. Midjourney items include Kling 4K remaster PNG downloads when highResImageSrc is present. Excludes raw private chats, credentials, and provider account details.",
   "items": [
     {
@@ -1859,6 +1859,150 @@
       "assetTier": "source image",
       "sourceAssetStore": "Hermes-project-assets",
       "sourceAssetRelease": "midjourney-dna-archive-2026-11-14"
+    },
+    {
+      "id": "2026-11-29-midjourney-66-offset-verdigris-forms",
+      "title": "Midjourney 66 — Offset Verdigris Forms",
+      "created": "2026-11-29",
+      "status": "midjourney_manual_saved",
+      "sourceTool": "Midjourney",
+      "imageSrc": "/assets/dna-archive/midjourney/2026-11-29/66_offset_verdigris_forms_manual_midjourney.jpg",
+      "originalImageSrc": "/assets/dna-archive/midjourney/2026-11-29/66_offset_verdigris_forms_manual_midjourney.jpg",
+      "prompt": "two asymmetrical abstract silhouette blocks, one muted sage-verdigris field and one near-black tapered field, generous ivory negative space, dry screenprint grain on warm paper, quiet editorial abstraction, usable as a package panel or hero crop --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "midjourneyPrompt": "two asymmetrical abstract silhouette blocks, one muted sage-verdigris field and one near-black tapered field, generous ivory negative space, dry screenprint grain on warm paper, quiet editorial abstraction, usable as a package panel or hero crop --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "analysis": "두 개의 비대칭 면이 아이보리 종이 위에 떨어져 있는 추상 그래픽이다. muted verdigris와 near-black의 긴장이 여백을 살리며, 패키지 패널·앱 hero crop·에디토리얼 표지에 절제된 구조감을 준다.",
+      "assetHash": "dd541df66c281cca9e09f785dfd39b187a5529025194ac4440859ffc6ae19b67",
+      "width": 1024,
+      "height": 1024,
+      "dnaClusters": [
+        "Quiet Abstract Motif",
+        "Verdigris Field",
+        "Editorial Negative Space",
+        "Tactile Paper Texture"
+      ],
+      "sourceAssetStore": "GitHub Release",
+      "sourceAssetRelease": "midjourney-dna-archive-2026-11-29",
+      "assetTier": "original 1024×1024"
+    },
+    {
+      "id": "2026-11-29-midjourney-67-inked-color-blocks",
+      "title": "Midjourney 67 — Inked Color Blocks",
+      "created": "2026-11-29",
+      "status": "midjourney_manual_saved",
+      "sourceTool": "Midjourney",
+      "imageSrc": "/assets/dna-archive/midjourney/2026-11-29/67_inked_color_blocks_manual_midjourney.jpg",
+      "originalImageSrc": "/assets/dna-archive/midjourney/2026-11-29/67_inked_color_blocks_manual_midjourney.jpg",
+      "prompt": "irregular hand-cut rectangular blocks arranged as a loose mosaic, muted coral, dusty cyan, pale sage and charcoal on warm ivory, grainy ink and paper texture, modular yet handmade pattern surface for packaging or cards --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "midjourneyPrompt": "irregular hand-cut rectangular blocks arranged as a loose mosaic, muted coral, dusty cyan, pale sage and charcoal on warm ivory, grainy ink and paper texture, modular yet handmade pattern surface for packaging or cards --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "analysis": "coral·dusty cyan·pale sage·charcoal의 불규칙한 블록이 종이 위에서 느슨한 모자이크를 이룬다. 모듈과 손맛이 함께 있어 패키지 랩·카드 뒷면·작은 디지털 배경에 잘 맞는다.",
+      "assetHash": "bdac632fb57720a273ac483b0a7a7dad655a82df8784f70ce8edfffb18ccb7af",
+      "width": 1024,
+      "height": 1024,
+      "dnaClusters": [
+        "Modular Geometry",
+        "Screenprint Texture",
+        "Warm-Cool Palette",
+        "Pattern Surface"
+      ],
+      "sourceAssetStore": "GitHub Release",
+      "sourceAssetRelease": "midjourney-dna-archive-2026-11-29",
+      "assetTier": "original 1024×1024"
+    },
+    {
+      "id": "2026-11-29-midjourney-68-monochrome-disc-texture",
+      "title": "Midjourney 68 — Monochrome Disc Texture",
+      "created": "2026-11-29",
+      "status": "midjourney_manual_saved",
+      "sourceTool": "Midjourney",
+      "imageSrc": "/assets/dna-archive/midjourney/2026-11-29/68_monochrome_disc_texture_manual_midjourney.jpg",
+      "originalImageSrc": "/assets/dna-archive/midjourney/2026-11-29/68_monochrome_disc_texture_manual_midjourney.jpg",
+      "prompt": "a close monochrome crop of a near-black ribbed circular disc against a rough silver-gray paper field, strong curved boundary, directional grooves and tactile analog contrast, premium material study for editorial cover or dark UI accent --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "midjourneyPrompt": "a close monochrome crop of a near-black ribbed circular disc against a rough silver-gray paper field, strong curved boundary, directional grooves and tactile analog contrast, premium material study for editorial cover or dark UI accent --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "analysis": "거친 silver-gray 종이 표면 위에 near-black의 리브가 있는 원형 물성이 크게 잘려 있다. 곡선 경계와 촘촘한 결이 강한 촉각 대비를 만들어 다크 UI accent·에디토리얼 표지·소재 스와치에 적합하다.",
+      "assetHash": "43f97b825cd19d84a5403f220e2d960a1aa45bd64ffb74774f2336fb376f9b41",
+      "width": 1024,
+      "height": 1024,
+      "dnaClusters": [
+        "Monochrome Material",
+        "Curved Boundary",
+        "Tactile Optical Material",
+        "Quiet Signal Rhythm"
+      ],
+      "sourceAssetStore": "GitHub Release",
+      "sourceAssetRelease": "midjourney-dna-archive-2026-11-29",
+      "assetTier": "original 1024×1024"
+    },
+    {
+      "id": "2026-11-29-midjourney-69-mist-blue-horizon",
+      "title": "Midjourney 69 — Mist Blue Horizon",
+      "created": "2026-11-29",
+      "status": "midjourney_manual_saved",
+      "sourceTool": "Midjourney",
+      "imageSrc": "/assets/dna-archive/midjourney/2026-11-29/69_mist_blue_horizon_manual_midjourney.jpg",
+      "originalImageSrc": "/assets/dna-archive/midjourney/2026-11-29/69_mist_blue_horizon_manual_midjourney.jpg",
+      "prompt": "minimal seascape split by a low straight horizon, desaturated blue-green water under a pale misty sky, fine paper grain and low contrast, spacious and contemplative ambient field for calm digital or brand backgrounds --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "midjourneyPrompt": "minimal seascape split by a low straight horizon, desaturated blue-green water under a pale misty sky, fine paper grain and low contrast, spacious and contemplative ambient field for calm digital or brand backgrounds --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "analysis": "낮고 곧은 수평선으로 나뉜 청록 바다와 옅은 안개 하늘의 미니멀한 장면이다. 저대비 종이결과 넓은 여백이 차분한 브랜드 배경·대기 화면·긴 호흡의 hero surface로 읽힌다.",
+      "assetHash": "62137ac7aa249eed4d38de73950c2f5d0db2bb293f33fd6afb880ca9938df7ac",
+      "width": 1024,
+      "height": 1024,
+      "dnaClusters": [
+        "Ambient Horizon",
+        "Muted Teal",
+        "Calm Field",
+        "Tactile Paper Texture"
+      ],
+      "sourceAssetStore": "GitHub Release",
+      "sourceAssetRelease": "midjourney-dna-archive-2026-11-29",
+      "assetTier": "original 1024×1024"
+    },
+    {
+      "id": "2026-11-29-midjourney-70-verdigris-dune-shadow",
+      "title": "Midjourney 70 — Verdigris Dune Shadow",
+      "created": "2026-11-29",
+      "status": "midjourney_manual_saved",
+      "sourceTool": "Midjourney",
+      "imageSrc": "/assets/dna-archive/midjourney/2026-11-29/70_verdigris_dune_shadow_manual_midjourney.jpg",
+      "originalImageSrc": "/assets/dna-archive/midjourney/2026-11-29/70_verdigris_dune_shadow_manual_midjourney.jpg",
+      "prompt": "an abstract sunlit dune or plaster plane with a deep green-gray upper field, warm sand surface, broad diagonal shadow and dark foreground streaks, granular matte texture and cinematic restrained light --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "midjourneyPrompt": "an abstract sunlit dune or plaster plane with a deep green-gray upper field, warm sand surface, broad diagonal shadow and dark foreground streaks, granular matte texture and cinematic restrained light --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "analysis": "verdigris 계열 상단 면과 warm sand 바닥을 가로지르는 넓은 대각 그림자가 핵심인 추상 풍경이다. granular matte 질감과 절제된 빛이 패키지 측면·hero 배경·물성 중심 브랜드 표면에 깊이를 준다.",
+      "assetHash": "1fab6cc6b88ed9b53bb99854f687c270cbed328499ade0286ded9f07f1d11521",
+      "width": 1024,
+      "height": 1024,
+      "dnaClusters": [
+        "Verdigris Field",
+        "Directional Shadow",
+        "Matte Mineral Surface",
+        "Warm-Cool Intelligence"
+      ],
+      "sourceAssetStore": "GitHub Release",
+      "sourceAssetRelease": "midjourney-dna-archive-2026-11-29",
+      "assetTier": "original 1024×1024"
+    },
+    {
+      "id": "2026-11-29-midjourney-71-fuchsia-flower-bloom",
+      "title": "Midjourney 71 — Fuchsia Flower Bloom",
+      "created": "2026-11-29",
+      "status": "midjourney_manual_saved",
+      "sourceTool": "Midjourney",
+      "imageSrc": "/assets/dna-archive/midjourney/2026-11-29/71_fuchsia_flower_bloom_manual_midjourney.jpg",
+      "originalImageSrc": "/assets/dna-archive/midjourney/2026-11-29/71_fuchsia_flower_bloom_manual_midjourney.jpg",
+      "prompt": "a cropped flower bloom in saturated fuchsia and coral with dark plum shadows, placed against a deep teal ground, grainy print texture and bold asymmetrical framing, vivid organic counterpoint for editorial or campaign surfaces --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "midjourneyPrompt": "a cropped flower bloom in saturated fuchsia and coral with dark plum shadows, placed against a deep teal ground, grainy print texture and bold asymmetrical framing, vivid organic counterpoint for editorial or campaign surfaces --ar 1:1 --style raw --s 120 --no text, letters, numbers, logo, watermark, poster, app icon, UI screenshot, product mockup, people, photo, robot, brain, neon AI gradient",
+      "analysis": "deep teal 바탕 위에 fuchsia·coral 꽃이 대담하게 잘려 들어온 스크린프린트 질감의 이미지다. 어두운 plum 그림자와 비대칭 프레이밍이 유기적인 긴장을 만들어 캠페인·에디토리얼·패키지 포인트면에 적합하다.",
+      "assetHash": "26b4fdb8414c80a5fd6ea73c619bce00f1ed25550937715770fdef36367f7487",
+      "width": 1024,
+      "height": 1024,
+      "dnaClusters": [
+        "Organic Bloom",
+        "Fuchsia Teal Contrast",
+        "Screenprint Texture",
+        "Editorial Crop"
+      ],
+      "sourceAssetStore": "GitHub Release",
+      "sourceAssetRelease": "midjourney-dna-archive-2026-11-29",
+      "assetTier": "original 1024×1024"
     }
   ]
 }
