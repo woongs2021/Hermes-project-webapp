@@ -10719,8 +10719,10 @@
 .paper-idea-shortlist-item .paper-idea-doi-link { align-self:start; color:var(--primary); font-size:.8rem; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
 @media(max-width:720px) { .paper-idea-shortlist-grid { grid-template-columns:1fr; } .paper-idea-shortlist-header { flex-direction:column; } }
 
-/* Design Company Radar: a compact, source-led design-learning watchlist. */
+/* Design Company Radar: tablet and below stays on the existing single filterable rail; desktop compares Korea and Global side by side. */
 .design-company-radar { display:grid; gap:18px; width:min(100%, 960px); margin:0 auto; }
+.design-company-radar-mobile-view { display:grid; gap:18px; }
+.design-company-radar-desktop-view { display:none; }
 .design-company-radar-intro { padding:clamp(22px,4vw,38px); border:1px solid var(--stroke); border-radius:22px; background:var(--panel-surface-strong); }
 .design-company-radar-intro .card-kicker { margin:0; }
 .design-company-radar-intro h3 { margin:7px 0 12px; color:var(--ink); font-family:inherit; font-size:clamp(1.65rem,3.2vw,2.7rem); font-weight:500; letter-spacing:-.06em; line-height:1.1; }
@@ -10754,5 +10756,20 @@
 .design-company-radar-links a:hover, .design-company-radar-links a:focus-visible { color:var(--ink); outline:none; text-decoration-thickness:2px; }
 .design-company-radar-policy, .design-company-radar-state { margin:0; padding:15px 17px; border:1px solid var(--stroke); border-radius:14px; color:var(--quiet-ink); background:color-mix(in srgb, var(--surface) 92%, transparent); font-size:.79rem; line-height:1.7; }
 .design-company-radar-state[role='alert'] { border-color:color-mix(in srgb, #c8693c 42%, var(--stroke)); color:var(--ink); }
+@media (min-width:1024px) {
+  .design-company-radar { width:min(100%, 1400px); }
+  .design-company-radar-mobile-view { display:none; }
+  .design-company-radar-desktop-view { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:18px; align-items:start; }
+  .design-company-radar-scope-column { display:grid; gap:12px; min-width:0; }
+  .design-company-radar-scope-column > header { display:flex; align-items:end; justify-content:space-between; gap:12px; padding:0 3px; border-bottom:1px solid var(--stroke); padding-bottom:11px; }
+  .design-company-radar-scope-column .card-kicker { margin:0; }
+  .design-company-radar-scope-column h4 { margin:0; color:var(--ink); font-size:1.1rem; letter-spacing:-.04em; }
+  .design-company-radar-scope-column h4 span { margin-left:5px; color:var(--quiet-ink); font-size:.76rem; font-weight:600; letter-spacing:0; }
+  .design-company-radar-scope-column .design-company-radar-list { gap:12px; }
+  .design-company-radar-scope-column .design-company-radar-card { grid-template-columns:52px minmax(0,1fr); gap:13px; padding:17px; }
+  .design-company-radar-scope-column .design-company-radar-links { grid-column:2; flex-direction:row; align-items:center; flex-wrap:wrap; gap:12px; }
+  .design-company-radar-scope-column .design-company-radar-links a { text-align:left; }
+  .design-company-radar-scope-column .design-company-radar-reasons { grid-template-columns:1fr; gap:10px; }
+}
 @media (max-width:720px) { .design-company-radar-card { grid-template-columns:50px minmax(0,1fr); gap:13px; padding:17px; } .design-company-radar-links { grid-column:2; flex-direction:row; align-items:center; flex-wrap:wrap; } .design-company-radar-links a { text-align:left; } .design-company-radar-reasons { grid-template-columns:1fr; gap:10px; } }
 @media (max-width:460px) { .design-company-radar-intro { padding:20px; } .design-company-radar-toolbar { align-items:flex-start; flex-direction:column; } .design-company-radar-card { grid-template-columns:1fr; gap:12px; } .design-company-radar-rank { grid-template-columns:auto auto; align-items:baseline; justify-content:start; gap:7px; } .design-company-radar-links { grid-column:auto; align-items:flex-start; } }

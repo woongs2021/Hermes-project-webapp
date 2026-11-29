@@ -53,6 +53,46 @@ function isRadarData(value: unknown): value is DesignCompanyRadarData {
   return typeof data.sourcePolicy === 'string' && Array.isArray(data.items) && data.items.every(isRadarItem)
 }
 
+function RadarList({ items, label }: { items: DesignCompanyRadarItem[]; label: string }) {
+  return (
+    <ol className="design-company-radar-list" aria-label={label}>
+      {items.map((item) => (
+        <li className="design-company-radar-card" key={item.id}>
+          <div className="design-company-radar-rank" aria-label={`학습 우선순위 ${item.priorityRank}위`}>
+            <span>Priority</span>
+            <strong>{String(item.priorityRank).padStart(2, '0')}</strong>
+          </div>
+          <div className="design-company-radar-main">
+            <div className="design-company-radar-title-row">
+              <h4>{item.name}</h4>
+              <span className={`design-company-radar-scope ${item.scope === 'Korea' ? 'is-korea' : ''}`}>{item.scope === 'Korea' ? '한국' : '글로벌'}</span>
+            </div>
+            <p className="design-company-radar-meta">{item.companyTypeKo} <span aria-hidden="true">·</span> {item.country}</p>
+            <p className="design-company-radar-focus">{item.designFocusKo}</p>
+            <dl className="design-company-radar-reasons">
+              <div>
+                <dt>왜 지금</dt>
+                <dd>{item.whyNowKo}</dd>
+              </div>
+              <div>
+                <dt>순위 근거</dt>
+                <dd>{item.rankRationaleKo}</dd>
+              </div>
+            </dl>
+            <ul className="design-company-radar-tags" aria-label={`${item.name} 태그`}>
+              {item.tags.map((tag) => <li key={tag}>{tag}</li>)}
+            </ul>
+          </div>
+          <div className="design-company-radar-links" aria-label={`${item.name} 외부 링크`}>
+            <a href={item.officialUrl} target="_blank" rel="noreferrer">공식 사이트 <span aria-hidden="true">↗</span></a>
+            <a href={item.evidenceUrl} target="_blank" rel="noreferrer">디자인 근거 <span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+      ))}
+    </ol>
+  )
+}
+
 export function DesignCompanyRadarPanel() {
   const [data, setData] = useState<DesignCompanyRadarData | null>(null)
   const [filter, setFilter] = useState<RadarFilter>('all')
@@ -83,6 +123,8 @@ export function DesignCompanyRadarPanel() {
   const visibleItems = useMemo(() => (
     data?.items.filter((item) => filter === 'all' || item.scope === filter) ?? []
   ), [data, filter])
+  const koreaItems = useMemo(() => data?.items.filter((item) => item.scope === 'Korea') ?? [], [data])
+  const globalItems = useMemo(() => data?.items.filter((item) => item.scope === 'Global') ?? [], [data])
 
   return (
     <section className="design-company-radar" aria-labelledby="design-company-radar-heading">
@@ -95,62 +137,47 @@ export function DesignCompanyRadarPanel() {
 
       {data ? (
         <>
-          <div className="design-company-radar-toolbar">
-            <div className="design-company-radar-filter" role="group" aria-label="회사 범위 필터">
-              {radarFilters.map((option) => (
-                <button
-                  key={option.id}
-                  type="button"
-                  className={filter === option.id ? 'active' : ''}
-                  aria-pressed={filter === option.id}
-                  onClick={() => setFilter(option.id)}
-                >
-                  {option.label}
-                </button>
-              ))}
+          <div className="design-company-radar-mobile-view">
+            <div className="design-company-radar-toolbar">
+              <div className="design-company-radar-filter" role="group" aria-label="회사 범위 필터">
+                {radarFilters.map((option) => (
+                  <button
+                    key={option.id}
+                    type="button"
+                    className={filter === option.id ? 'active' : ''}
+                    aria-pressed={filter === option.id}
+                    onClick={() => setFilter(option.id)}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+              <p aria-live="polite">{visibleItems.length}개 회사</p>
             </div>
-            <p aria-live="polite">{visibleItems.length}개 회사</p>
+
+            {visibleItems.length > 0 ? (
+              <RadarList items={visibleItems} label="디자인 회사 학습 우선순위 목록" />
+            ) : (
+              <p className="design-company-radar-state">선택한 범위에 해당하는 회사가 없습니다.</p>
+            )}
           </div>
 
-          {visibleItems.length > 0 ? (
-            <ol className="design-company-radar-list" aria-label="디자인 회사 학습 우선순위 목록">
-              {visibleItems.map((item) => (
-                <li className="design-company-radar-card" key={item.id}>
-                  <div className="design-company-radar-rank" aria-label={`학습 우선순위 ${item.priorityRank}위`}>
-                    <span>Priority</span>
-                    <strong>{String(item.priorityRank).padStart(2, '0')}</strong>
-                  </div>
-                  <div className="design-company-radar-main">
-                    <div className="design-company-radar-title-row">
-                      <h4>{item.name}</h4>
-                      <span className={`design-company-radar-scope ${item.scope === 'Korea' ? 'is-korea' : ''}`}>{item.scope === 'Korea' ? '한국' : '글로벌'}</span>
-                    </div>
-                    <p className="design-company-radar-meta">{item.companyTypeKo} <span aria-hidden="true">·</span> {item.country}</p>
-                    <p className="design-company-radar-focus">{item.designFocusKo}</p>
-                    <dl className="design-company-radar-reasons">
-                      <div>
-                        <dt>왜 지금</dt>
-                        <dd>{item.whyNowKo}</dd>
-                      </div>
-                      <div>
-                        <dt>순위 근거</dt>
-                        <dd>{item.rankRationaleKo}</dd>
-                      </div>
-                    </dl>
-                    <ul className="design-company-radar-tags" aria-label={`${item.name} 태그`}>
-                      {item.tags.map((tag) => <li key={tag}>{tag}</li>)}
-                    </ul>
-                  </div>
-                  <div className="design-company-radar-links" aria-label={`${item.name} 외부 링크`}>
-                    <a href={item.officialUrl} target="_blank" rel="noreferrer">공식 사이트 <span aria-hidden="true">↗</span></a>
-                    <a href={item.evidenceUrl} target="_blank" rel="noreferrer">디자인 근거 <span aria-hidden="true">↗</span></a>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          ) : (
-            <p className="design-company-radar-state">선택한 범위에 해당하는 회사가 없습니다.</p>
-          )}
+          <div className="design-company-radar-desktop-view">
+            <section className="design-company-radar-scope-column" aria-labelledby="design-company-radar-korea-heading">
+              <header>
+                <p className="card-kicker">Korea</p>
+                <h4 id="design-company-radar-korea-heading">한국 <span>{koreaItems.length}</span></h4>
+              </header>
+              <RadarList items={koreaItems} label="한국 디자인 회사 학습 우선순위 목록" />
+            </section>
+            <section className="design-company-radar-scope-column" aria-labelledby="design-company-radar-global-heading">
+              <header>
+                <p className="card-kicker">Global</p>
+                <h4 id="design-company-radar-global-heading">글로벌 <span>{globalItems.length}</span></h4>
+              </header>
+              <RadarList items={globalItems} label="글로벌 디자인 회사 학습 우선순위 목록" />
+            </section>
+          </div>
           <p className="design-company-radar-policy">{data.sourcePolicy}</p>
         </>
       ) : error ? (
