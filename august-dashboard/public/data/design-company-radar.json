@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T04:17:19Z",
+  "generatedAt": "2026-11-30T04:30:28Z",
   "sourcePolicy": "공개된 공식 회사·디자인 조직 페이지를 우선 사용한 디자인 중심 회사 레이더다. 순위는 기업 규모 순위가 아니라 Chris의 Design DNA·브랜드 시스템·UX/Product·디자인 리더십 학습 적합도를 기준으로 한 초기 큐레이션이다.",
   "items": [
     {
@@ -231,11 +231,11 @@
         "Digital",
         "Culture"
       ],
-      "priorityRank": 12
+      "priorityRank": 13
     },
     {
       "id": "kr-plusx",
-      "priorityRank": 13,
+      "priorityRank": 14,
       "name": "Plus X",
       "scope": "Korea",
       "country": "South Korea",
@@ -254,7 +254,7 @@
     },
     {
       "id": "global-landor",
-      "priorityRank": 14,
+      "priorityRank": 15,
       "name": "Landor",
       "scope": "Global",
       "country": "Global",
@@ -273,7 +273,7 @@
     },
     {
       "id": "kr-kia-design",
-      "priorityRank": 15,
+      "priorityRank": 16,
       "name": "Kia Design",
       "scope": "Korea",
       "country": "South Korea",
@@ -308,11 +308,11 @@
         "Web design",
         "Identity"
       ],
-      "priorityRank": 16
+      "priorityRank": 17
     },
     {
       "id": "global-instrument",
-      "priorityRank": 17,
+      "priorityRank": 18,
       "name": "Instrument",
       "scope": "Global",
       "country": "United States",
@@ -347,11 +347,11 @@
         "Packaging",
         "Editorial"
       ],
-      "priorityRank": 18
+      "priorityRank": 19
     },
     {
       "id": "kr-ahn-graphics",
-      "priorityRank": 19,
+      "priorityRank": 20,
       "name": "Ahn Graphics",
       "scope": "Korea",
       "country": "South Korea",
@@ -370,7 +370,7 @@
     },
     {
       "id": "global-designstudio",
-      "priorityRank": 20,
+      "priorityRank": 21,
       "name": "DesignStudio",
       "scope": "Global",
       "country": "United Kingdom",
@@ -389,7 +389,7 @@
     },
     {
       "id": "kr-mmmg",
-      "priorityRank": 21,
+      "priorityRank": 22,
       "name": "MMMG",
       "scope": "Korea",
       "country": "South Korea",
@@ -408,7 +408,7 @@
     },
     {
       "id": "global-akqa",
-      "priorityRank": 22,
+      "priorityRank": 23,
       "name": "AKQA",
       "scope": "Global",
       "country": "Global",
@@ -427,7 +427,7 @@
     },
     {
       "id": "kr-fnt",
-      "priorityRank": 23,
+      "priorityRank": 24,
       "name": "fnt",
       "scope": "Korea",
       "country": "South Korea",
@@ -446,7 +446,7 @@
     },
     {
       "id": "kr-everyday-practice",
-      "priorityRank": 24,
+      "priorityRank": 25,
       "name": "Everyday Practice",
       "scope": "Korea",
       "country": "South Korea",
@@ -465,7 +465,7 @@
     },
     {
       "id": "kr-sulki-min",
-      "priorityRank": 25,
+      "priorityRank": 26,
       "name": "Sulki and Min",
       "scope": "Korea",
       "country": "South Korea",
@@ -485,7 +485,7 @@
     },
     {
       "id": "global-porto-rocha",
-      "priorityRank": 26,
+      "priorityRank": 27,
       "name": "PORTO ROCHA",
       "scope": "Global",
       "country": "United States / United Kingdom",
@@ -505,7 +505,7 @@
     },
     {
       "id": "kr-sandoll",
-      "priorityRank": 27,
+      "priorityRank": 28,
       "name": "Sandoll",
       "scope": "Korea",
       "country": "South Korea",
@@ -525,7 +525,7 @@
     },
     {
       "id": "global-dixon-baxi",
-      "priorityRank": 28,
+      "priorityRank": 29,
       "name": "DixonBaxi",
       "scope": "Global",
       "country": "United Kingdom",
@@ -545,7 +545,7 @@
     },
     {
       "id": "kr-zero-per-zero",
-      "priorityRank": 29,
+      "priorityRank": 30,
       "name": "ZERO PER ZERO",
       "scope": "Korea",
       "country": "South Korea",
@@ -565,7 +565,7 @@
     },
     {
       "id": "global-base-design",
-      "priorityRank": 30,
+      "priorityRank": 31,
       "name": "Base Design",
       "scope": "Global",
       "country": "Belgium / United States / Switzerland / Australia / Vietnam",
@@ -585,7 +585,7 @@
     },
     {
       "id": "global-wolff-olins",
-      "priorityRank": 31,
+      "priorityRank": 12,
       "name": "Wolff Olins",
       "scope": "Global",
       "country": "United Kingdom / United States",
@@ -593,7 +593,7 @@
       "companyTypeKo": "글로벌 브랜드·경험 디자인 에이전시",
       "designFocusKo": "브랜드 전략과 아이덴티티, 디지털·서비스 접점을 연결해 조직 변화와 성장에 작동하는 브랜드 시스템을 설계하는 디자인 회사다.",
       "whyNowKo": "브랜드가 제품·서비스·조직·문화 속에서 지속적으로 작동해야 하는 지금, 표현을 넘어 운영 가능한 브랜드 시스템을 관찰하기 좋다.",
-      "rankRationaleKo": "COLLINS와 중복되지 않으며, 브랜드의 문화적 표현력과 대비되는 조직 변화·확장 가능한 시스템 관점을 보완하는 신규 비교축이다.",
+      "rankRationaleKo": "랜드마크급 브랜드 전환 사례를 통해 Design DNA·조직 변화·확장 가능한 경험 시스템을 함께 학습할 수 있는 상위 비교축이다.",
       "officialUrl": "https://www.wolffolins.com/",
       "evidenceUrl": "https://www.wolffolins.com/work/",
       "tags": [
