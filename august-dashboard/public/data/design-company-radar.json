@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T01:10:34.021Z",
+  "generatedAt": "2026-11-30T04:17:19Z",
   "sourcePolicy": "공개된 공식 회사·디자인 조직 페이지를 우선 사용한 디자인 중심 회사 레이더다. 순위는 기업 규모 순위가 아니라 Chris의 Design DNA·브랜드 시스템·UX/Product·디자인 리더십 학습 적합도를 기준으로 한 초기 큐레이션이다.",
   "items": [
     {
@@ -581,6 +581,26 @@
         "Identity systems",
         "Digital experience",
         "Global network"
+      ]
+    },
+    {
+      "id": "global-wolff-olins",
+      "priorityRank": 31,
+      "name": "Wolff Olins",
+      "scope": "Global",
+      "country": "United Kingdom / United States",
+      "companyType": "design_agency",
+      "companyTypeKo": "글로벌 브랜드·경험 디자인 에이전시",
+      "designFocusKo": "브랜드 전략과 아이덴티티, 디지털·서비스 접점을 연결해 조직 변화와 성장에 작동하는 브랜드 시스템을 설계하는 디자인 회사다.",
+      "whyNowKo": "브랜드가 제품·서비스·조직·문화 속에서 지속적으로 작동해야 하는 지금, 표현을 넘어 운영 가능한 브랜드 시스템을 관찰하기 좋다.",
+      "rankRationaleKo": "COLLINS와 중복되지 않으며, 브랜드의 문화적 표현력과 대비되는 조직 변화·확장 가능한 시스템 관점을 보완하는 신규 비교축이다.",
+      "officialUrl": "https://www.wolffolins.com/",
+      "evidenceUrl": "https://www.wolffolins.com/work/",
+      "tags": [
+        "Brand systems",
+        "Brand strategy",
+        "Digital experience",
+        "Organizational change"
       ]
     }
   ]
