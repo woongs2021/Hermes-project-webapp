@@ -1,6 +1,6 @@
 {
   "title": "AI 대체 직업 현황판 · Top 100",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "methodology": "점수는 과업 수준의 생성형 AI 자동화 노출을 읽기 위한 큐레이션 휴리스틱/업데이트 기준선입니다. 관측된 인과 결과, 해고 예측 또는 고용 전망이 아닙니다.",
   "sources": [
     {
@@ -16,7 +16,7 @@
       "url": "https://arxiv.org/abs/2303.10130"
     },
     {
-      "label": "Anthropic Economic Index (2025)",
+      "label": "Anthropic Economic Index (2026)",
       "url": "https://www.anthropic.com/economic-index"
     },
     {
