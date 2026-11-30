@@ -131,8 +131,8 @@ export function DesignCompanyRadarPanel() {
       <header className="design-company-radar-intro">
         <p className="card-kicker">Design learning watchlist</p>
         <h3 id="design-company-radar-heading">Design Company Radar</h3>
-        <p>Design DNA, 브랜드 시스템, 제품·서비스 경험, 디자인 리더십을 학습하기 위해 큐레이션한 디자인 회사 관찰 목록입니다.</p>
-        <p className="design-company-radar-boundary"><strong>사실 경계:</strong> 이 순위는 기업의 매출·성장·시장가치·사업 성과 순위가 아니라, 디자인 학습 우선순위를 위한 초기 큐레이션입니다.</p>
+        <p>디자인사·문화적 영향력, 국제적 동료·업계 인정, 대표 작업의 범위와 질, 현재의 영향력을 기준으로 큐레이션한 디자인 회사 관찰 목록입니다.</p>
+        <p className="design-company-radar-boundary"><strong>사실 경계:</strong> 이 순위는 기업의 매출·성장·시장가치·사업 성과 순위가 아니라, 보편적 디자인 명성에 관한 편집적 큐레이션 판단입니다.</p>
       </header>
 
       {data ? (
