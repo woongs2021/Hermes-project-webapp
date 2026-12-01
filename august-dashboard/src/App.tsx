@@ -1975,28 +1975,6 @@ function ResearchKanbanPanel({ selectedResearchId }: { selectedResearchId?: stri
 
   return (
     <div className="research-board-grid" aria-label="Chronological research kanban board">
-      <section className="content-card paper-idea-shortlist-card" aria-label="Dissertation idea priority paper shortlist">
-        <div className="paper-idea-shortlist-header">
-          <div>
-            <p className="card-kicker">Paper idea priority shortlist</p>
-            <h3>교육자의 판단권과 학습자의 통제권을 위한 검증 논문</h3>
-            <p>두 논문 아이디어에 직접 관련된 공개 안전 shortlist입니다. 관련성 {paperIdeaShortlist.selection.directRelevanceThreshold}/100 이상, 검증 GO인 항목만 최대 {paperIdeaShortlist.selection.maximumVisible}편까지 보입니다.</p>
-          </div>
-          <span className="paper-idea-count">{paperIdeaShortlist.items.length} / {paperIdeaShortlist.selection.maximumVisible} 공개</span>
-        </div>
-        <p className="paper-idea-rule">{paperIdeaShortlist.items.length < paperIdeaShortlist.selection.maximumVisible ? '강한 관련성이 부족하면 네 번째 항목을 억지로 채우지 않습니다.' : '네 항목 모두 직접 관련성 기준과 공개 검증 상태를 충족합니다.'}</p>
-        <div className="paper-idea-shortlist-grid">
-          {paperIdeaShortlist.items.map((item: PaperIdeaShortlistItem) => (
-            <article className="paper-idea-shortlist-item" key={item.id}>
-              <div className="paper-idea-badges"><span>{item.idea === 'educator-judgment' ? 'A · 교육자 판단권' : 'B · 학습자 통제권'}</span><strong>{item.directRelevance}/100</strong></div>
-              <h4><a className="paper-idea-title-link" href={item.url} target="_blank" rel="noreferrer" aria-label={`${item.title} 논문 원문 열기`}>{item.title}<span aria-hidden="true"> ↗</span></a></h4><p className="paper-idea-title-ko">{item.titleKo}</p><p>{item.summary}</p><p className="paper-idea-fit">{item.fit}</p>
-              <footer><span>{item.authors} · {item.venue} · {item.year}</span><span>{item.evidenceLevel} · {item.validationStatus}</span></footer>
-              <a className="paper-idea-doi-link" href={item.url} target="_blank" rel="noreferrer">논문 원문 / DOI 열기 <span aria-hidden="true">↗</span></a>
-            </article>
-          ))}
-        </div>
-        <p className="paper-idea-validation-note">검증이 HOLD이거나 공개 안전 계약을 통과하지 못하면 새 항목을 발행하지 않고 이전 검증본을 유지합니다.</p>
-      </section>
       <article className="content-card research-board-brief">
         <p className="card-kicker">Research loop archive</p>
         <h3>초창기 기록부터 시간순으로 보는 논문 칸반</h3>
@@ -2242,6 +2220,29 @@ function ResearchKanbanPanel({ selectedResearchId }: { selectedResearchId?: stri
       ) : null}
 
       {selectedWeekTrend ? <WeeklyResearchTrendPanel trend={selectedWeekTrend} /> : null}
+
+      <section className="content-card paper-idea-shortlist-card" aria-label="Dissertation idea priority paper shortlist">
+        <div className="paper-idea-shortlist-header">
+          <div>
+            <p className="card-kicker">Paper idea priority shortlist</p>
+            <h3>교육자의 판단권과 학습자의 통제권을 위한 검증 논문</h3>
+            <p>두 논문 아이디어에 직접 관련된 공개 안전 shortlist입니다. 관련성 {paperIdeaShortlist.selection.directRelevanceThreshold}/100 이상, 검증 GO인 항목만 최대 {paperIdeaShortlist.selection.maximumVisible}편까지 보입니다.</p>
+          </div>
+          <span className="paper-idea-count">{paperIdeaShortlist.items.length} / {paperIdeaShortlist.selection.maximumVisible} 공개</span>
+        </div>
+        <p className="paper-idea-rule">{paperIdeaShortlist.items.length < paperIdeaShortlist.selection.maximumVisible ? '강한 관련성이 부족하면 네 번째 항목을 억지로 채우지 않습니다.' : '네 항목 모두 직접 관련성 기준과 공개 검증 상태를 충족합니다.'}</p>
+        <div className="paper-idea-shortlist-grid">
+          {paperIdeaShortlist.items.map((item: PaperIdeaShortlistItem) => (
+            <article className="paper-idea-shortlist-item" key={item.id}>
+              <div className="paper-idea-badges"><span>{item.idea === 'educator-judgment' ? 'A · 교육자 판단권' : 'B · 학습자 통제권'}</span><strong>{item.directRelevance}/100</strong></div>
+              <h4><a className="paper-idea-title-link" href={item.url} target="_blank" rel="noreferrer" aria-label={`${item.title} 논문 원문 열기`}>{item.title}<span aria-hidden="true"> ↗</span></a></h4><p className="paper-idea-title-ko">{item.titleKo}</p><p>{item.summary}</p><p className="paper-idea-fit">{item.fit}</p>
+              <footer><span>{item.authors} · {item.venue} · {item.year}</span><span>{item.evidenceLevel} · {item.validationStatus}</span></footer>
+              <a className="paper-idea-doi-link" href={item.url} target="_blank" rel="noreferrer">논문 원문 / DOI 열기 <span aria-hidden="true">↗</span></a>
+            </article>
+          ))}
+        </div>
+        <p className="paper-idea-validation-note">검증이 HOLD이거나 공개 안전 계약을 통과하지 못하면 새 항목을 발행하지 않고 이전 검증본을 유지합니다.</p>
+      </section>
 
     </div>
   )
