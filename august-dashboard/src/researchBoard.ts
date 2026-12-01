@@ -18,6 +18,8 @@ export type ResearchBoardItem = {
   koreanSourceStatus: string
   score: number
   duplicateSignal: string
+  curationStatus: 'standard_candidate' | 'chris_direct_weekly_pick'
+  curationNote: string
   status: 'daily_candidate' | 'friday_final_pick'
   validationStatus: 'unreviewed' | 'GO' | 'WATCH' | 'HOLD'
   publicSafe: boolean

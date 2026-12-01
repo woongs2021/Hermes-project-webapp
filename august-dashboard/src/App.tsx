@@ -2191,6 +2191,7 @@ function ResearchKanbanPanel({ selectedResearchId }: { selectedResearchId?: stri
                       <small>{item.dateKst} · {item.isoWeek}</small>
                       <span className="research-card-meta">
                         <em>{item.validationStatus}</em>
+                        {item.curationStatus === 'chris_direct_weekly_pick' ? <em>Chris 이번 주 1픽 · 검증 전</em> : null}
                         <em>{sourceAccessLabel(item)}</em>
                         {item.status === 'friday_final_pick' ? <em>final pick</em> : null}
                       </span>

@@ -28,6 +28,8 @@ const allowedItemKeys = new Set([
   'koreanSourceStatus',
   'score',
   'duplicateSignal',
+  'curationStatus',
+  'curationNote',
   'status',
   'validationStatus',
   'publicSafe',
@@ -223,6 +225,8 @@ function normalizeResearchItem(item, index, selectedIndex = new Map()) {
     koreanSourceStatus: koreanSourceStatusFromSource(item),
     sourceAccess: firstNonEmpty(item.source_access, item.source_access_confidence),
     duplicateSignal: firstNonEmpty(item.duplicate_repeat_signal, item.duplicate_key, item.muyeol_validation_note) ?? 'new; no duplicate signal specified in normalized source',
+    curationStatus: item.curation_status === 'chris_direct_weekly_pick' ? 'chris_direct_weekly_pick' : 'standard_candidate',
+    curationNote: firstNonEmpty(item.curation_note) ?? '정규 후보; Muyeol 검증 상태는 별도로 표시',
   }
 
   for (const [field, value] of Object.entries(normalized)) {
@@ -252,6 +256,8 @@ function normalizeResearchItem(item, index, selectedIndex = new Map()) {
     koreanSourceStatus: normalized.koreanSourceStatus,
     score,
     duplicateSignal: normalized.duplicateSignal,
+    curationStatus: normalized.curationStatus,
+    curationNote: normalized.curationNote,
     status: selectedStatus ? 'friday_final_pick' : 'daily_candidate',
     validationStatus: selectedStatus ?? 'unreviewed',
     publicSafe: true,
