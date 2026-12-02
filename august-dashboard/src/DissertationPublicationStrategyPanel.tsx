@@ -1,5 +1,12 @@
 import './dissertation-publication-strategy.css'
 
+type Venue = {
+  name: string
+  type: string
+  href: string
+  note: string
+}
+
 type StrategyComparison = {
   idea: string
   title: string
@@ -7,6 +14,7 @@ type StrategyComparison = {
   claim: string
   avoid: string
   minimum: string
+  venues: Venue[]
 }
 
 const comparisons: StrategyComparison[] = [
@@ -17,6 +25,11 @@ const comparisons: StrategyComparison[] = [
     claim: '교육 효과나 AI의 교사 대체를 증명하는 대신, 구체적 업무 사용 장면에서 교사 주도 협업을 가능하게 하는 인터페이스 설계 요구를 도출한다.',
     avoid: '제품 홍보처럼 보이는 서술, 일반적 만족도 설문, 작은 질적 표본을 학습 성과로 일반화하는 주장은 피합니다.',
     minimum: '성인 교육자·강사 8–15명과 수업안·자료 변환·질문 분류·피드백 초안 중 2–4개 과업을 확보합니다. 과업 기반 프로토타입 세션에서 화면·로그·산출물 흔적과 인터뷰를 함께 수집하고, 수정·거절·불신 행동까지 분석해 4–6개의 디자인 원칙으로 정리합니다.',
+    venues: [
+      { name: 'Archives of Design Research (ADR)', type: '디자인 저널', href: 'https://www.aodr.org/', note: '교육자 AI 조교를 교사 업무 흐름, 신뢰·통제, 책임 있는 상호작용의 디자인 원칙으로 제시할 때 가장 자연스럽습니다.' },
+      { name: 'HCI Korea', type: 'HCI 학술행사', href: 'https://hcikorea.org/', note: '교사–생성형 AI 상호작용, 과업 기반 사용성, 현장 사용자 연구가 핵심일 때 적합합니다.' },
+      { name: '한국교육공학회 · 교육공학연구', type: '교육공학 저널·학회', href: 'https://www.kset.or.kr/', note: '수업 설계 지원과 교육 현장 적용 근거가 디자인 결과만큼 중심일 때 검토합니다.' },
+    ],
   },
   {
     idea: 'Idea 03',
@@ -25,6 +38,12 @@ const comparisons: StrategyComparison[] = [
     claim: 'AI 저작 여부를 판별하는 것이 아니라, 과정 증거가 기여·품질·권리 위험·불확실성에 관한 검토자의 질문과 판단을 더 구체화하는지 살핀다.',
     avoid: '“A는 나쁘고 B는 좋다”는 이분법, 결과물 품질 차이, 단순 선호도 집계, 평가 기준을 선언하지 않은 혼합 검토자 역할은 피합니다. 실제 업무 성과·채용 결과·AI 사용의 진정성으로 일반화하지 않습니다.',
     minimum: '연구자 제작 AX 프로젝트 시나리오 4개를 만듭니다. 결과물·브리프·기본 AI 공개는 같게, 과정 증거만 다르게 두고 이해 가능성·보정된 신뢰·책임/위험 인식·질문 구체성·불확실성으로 구조화해 검토합니다. 10명 이상은 탐색적 질적 검토로 한정하고, 가능하면 1단계 비평 후 개선, 2단계에서 별도 검토자 비교를 수행합니다.',
+    venues: [
+      { name: 'HCI Korea', type: 'HCI 학술행사', href: 'https://hcikorea.org/', note: '과정 공개 방식의 A/B 비교가 검토자 판단, 신뢰 보정, 위험 인식에 미치는 상호작용 연구로 가장 잘 맞습니다.' },
+      { name: 'Archives of Design Research (ADR)', type: '디자인 저널', href: 'https://www.aodr.org/', note: 'AI 보조 포트폴리오의 투명성·책임성 제시 방식과 디자인 지침을 핵심 기여로 둘 때 적합합니다.' },
+      { name: '한국감성과학회', type: 'UX·감성 연구 학회', href: 'https://www.koses.or.kr/', note: '보정된 신뢰, 인지부하, 수용성, 사용자 경험 반응을 구조적으로 측정할 때 검토합니다.' },
+      { name: '한국디자인문화학회지', type: '디자인 저널·학회', href: 'https://dcs.or.kr/', note: '생성형 AI 시대의 창작성, 포트폴리오 문화, 평가 규범으로 논의를 확장할 때 적합합니다.' },
+    ],
   },
   {
     idea: 'Idea 02',
@@ -33,6 +52,12 @@ const comparisons: StrategyComparison[] = [
     claim: '어떤 에이전트가 점수를 높이는가가 아니라, 어떤 개인화 조건과 패턴이 학습자의 주체성·신뢰·설명 이해·피드백 활용을 지원하거나 부담시키는지 밝힌다.',
     avoid: '기능·콘텐츠·말투 차이를 개인화 효과와 혼동하는 설계, 검정력이 낮은 학습효과 주장, 개인정보 범위가 불명확한 수집은 피합니다.',
     minimum: '모델·기능·콘텐츠·사용 시간은 동일하게 두고 정의된 규칙만 개인화합니다. 성인·대학생부터 모집해 사전 설문, 상호작용 흔적, 인터뷰를 결합하고 성적만이 아니라 통제감·부담·신뢰·자기설명·수정 행동을 결과로 봅니다.',
+    venues: [
+      { name: 'HCI Korea', type: 'HCI 학술행사', href: 'https://hcikorea.org/', note: '개인화 에이전트의 신뢰, 주도권·통제, 프라이버시와 상호작용 UX를 중심에 둘 때 1순위 후보입니다.' },
+      { name: '한국교육공학회 · 교육공학연구', type: '교육공학 저널·학회', href: 'https://www.kset.or.kr/', note: '학습설계와 자기조절학습의 근거가 탄탄하고 교육적 적용이 중심일 때 적합합니다.' },
+      { name: '한국감성과학회', type: 'UX·감성 연구 학회', href: 'https://www.koses.or.kr/', note: '개인화가 만드는 신뢰·부담·수용성·정서 반응을 주요 결과로 다룰 때 검토합니다.' },
+      { name: 'Archives of Design Research (ADR)', type: '디자인 저널', href: 'https://www.aodr.org/', note: '학습 효과 비교보다 책임 있는 개인화 상호작용 프레임워크를 핵심 기여로 삼을 때 적합합니다.' },
+    ],
   },
 ]
 
@@ -81,9 +106,23 @@ export function DissertationPublicationStrategyPanel() {
                 <dd>{comparison.minimum}</dd>
               </div>
             </dl>
+            <section className="publication-strategy-venues" aria-label={`${comparison.title} 투고 후보`}>
+              <p>국내 투고 후보 · 적합성 순위</p>
+              <ol>
+                {comparison.venues.map((venue) => (
+                  <li key={venue.href}>
+                    <a href={venue.href} target="_blank" rel="noreferrer">{venue.name}</a>
+                    <span>{venue.type}</span>
+                    <small>{venue.note}</small>
+                  </li>
+                ))}
+              </ol>
+            </section>
           </article>
         ))}
       </div>
+
+      <p className="publication-strategy-venue-note">위 순위는 현재 연구 주제와 방법의 <strong>적합성</strong>에 대한 추천이며 채택 가능성을 보장하지 않습니다. 투고 직전에는 각 공식 사이트에서 최신 마감, 심사 규정, 원고 양식과 색인 정보를 다시 확인합니다.</p>
 
       <section className="publication-strategy-positioning" aria-labelledby="publication-strategy-positioning-title">
         <div>
