@@ -5,6 +5,8 @@ type Venue = {
   type: string
   href: string
   note: string
+  acceptance: string
+  acceptanceBasis: string
 }
 
 type StrategyComparison = {
@@ -26,9 +28,9 @@ const comparisons: StrategyComparison[] = [
     avoid: '제품 홍보처럼 보이는 서술, 일반적 만족도 설문, 작은 질적 표본을 학습 성과로 일반화하는 주장은 피합니다.',
     minimum: '성인 교육자·강사 8–15명과 수업안·자료 변환·질문 분류·피드백 초안 중 2–4개 과업을 확보합니다. 과업 기반 프로토타입 세션에서 화면·로그·산출물 흔적과 인터뷰를 함께 수집하고, 수정·거절·불신 행동까지 분석해 4–6개의 디자인 원칙으로 정리합니다.',
     venues: [
-      { name: 'Archives of Design Research (ADR)', type: '디자인 저널', href: 'https://www.aodr.org/', note: '교육자 AI 조교를 교사 업무 흐름, 신뢰·통제, 책임 있는 상호작용의 디자인 원칙으로 제시할 때 가장 자연스럽습니다.' },
-      { name: 'HCI Korea', type: 'HCI 학술행사', href: 'https://hcikorea.org/', note: '교사–생성형 AI 상호작용, 과업 기반 사용성, 현장 사용자 연구가 핵심일 때 적합합니다.' },
-      { name: '한국교육공학회 · 교육공학연구', type: '교육공학 저널·학회', href: 'https://www.kset.or.kr/', note: '수업 설계 지원과 교육 현장 적용 근거가 디자인 결과만큼 중심일 때 검토합니다.' },
+      { name: 'Archives of Design Research (ADR)', type: '디자인 저널', href: 'https://www.aodr.org/', note: '교육자 AI 조교를 교사 업무 흐름, 신뢰·통제, 책임 있는 상호작용의 디자인 원칙으로 제시할 때 가장 자연스럽습니다.', acceptance: '3위 · 스트레치', acceptanceBasis: '디자인 지식 기여와 질적 증거의 밀도가 충분할 때 도전합니다.' },
+      { name: 'HCI Korea', type: 'HCI 학술행사', href: 'https://hcikorea.org/', note: '교사–생성형 AI 상호작용, 과업 기반 사용성, 현장 사용자 연구가 핵심일 때 적합합니다.', acceptance: '1위 · 상대적 우선', acceptanceBasis: '실제 과업·사용자 연구를 명료한 HCI 질문으로 좁힐 수 있어 첫 제출 경로로 가장 현실적입니다.' },
+      { name: '한국교육공학회 · 교육공학연구', type: '교육공학 저널·학회', href: 'https://www.kset.or.kr/', note: '수업 설계 지원과 교육 현장 적용 근거가 디자인 결과만큼 중심일 때 검토합니다.', acceptance: '2위 · 조건부 우선', acceptanceBasis: '교육 적용과 연구방법의 근거가 디자인 제안과 동등하게 갖춰질 때 순위가 올라갑니다.' },
     ],
   },
   {
@@ -39,10 +41,10 @@ const comparisons: StrategyComparison[] = [
     avoid: '“A는 나쁘고 B는 좋다”는 이분법, 결과물 품질 차이, 단순 선호도 집계, 평가 기준을 선언하지 않은 혼합 검토자 역할은 피합니다. 실제 업무 성과·채용 결과·AI 사용의 진정성으로 일반화하지 않습니다.',
     minimum: '연구자 제작 AX 프로젝트 시나리오 4개를 만듭니다. 결과물·브리프·기본 AI 공개는 같게, 과정 증거만 다르게 두고 이해 가능성·보정된 신뢰·책임/위험 인식·질문 구체성·불확실성으로 구조화해 검토합니다. 10명 이상은 탐색적 질적 검토로 한정하고, 가능하면 1단계 비평 후 개선, 2단계에서 별도 검토자 비교를 수행합니다.',
     venues: [
-      { name: 'HCI Korea', type: 'HCI 학술행사', href: 'https://hcikorea.org/', note: '과정 공개 방식의 A/B 비교가 검토자 판단, 신뢰 보정, 위험 인식에 미치는 상호작용 연구로 가장 잘 맞습니다.' },
-      { name: 'Archives of Design Research (ADR)', type: '디자인 저널', href: 'https://www.aodr.org/', note: 'AI 보조 포트폴리오의 투명성·책임성 제시 방식과 디자인 지침을 핵심 기여로 둘 때 적합합니다.' },
-      { name: '한국감성과학회', type: 'UX·감성 연구 학회', href: 'https://www.koses.or.kr/', note: '보정된 신뢰, 인지부하, 수용성, 사용자 경험 반응을 구조적으로 측정할 때 검토합니다.' },
-      { name: '한국디자인문화학회지', type: '디자인 저널·학회', href: 'https://dcs.or.kr/', note: '생성형 AI 시대의 창작성, 포트폴리오 문화, 평가 규범으로 논의를 확장할 때 적합합니다.' },
+      { name: 'HCI Korea', type: 'HCI 학술행사', href: 'https://hcikorea.org/', note: '과정 공개 방식의 A/B 비교가 검토자 판단, 신뢰 보정, 위험 인식에 미치는 상호작용 연구로 가장 잘 맞습니다.', acceptance: '1위 · 상대적 우선', acceptanceBasis: '통제된 A/B 자극물과 검토자 판단이라는 현재 설계가 HCI 연구 질문으로 가장 짧게 연결됩니다.' },
+      { name: 'Archives of Design Research (ADR)', type: '디자인 저널', href: 'https://www.aodr.org/', note: 'AI 보조 포트폴리오의 투명성·책임성 제시 방식과 디자인 지침을 핵심 기여로 둘 때 적합합니다.', acceptance: '4위 · 스트레치', acceptanceBasis: '실험 결과를 넘어 재사용 가능한 디자인 지식·지침으로 끌어올릴 때만 우선합니다.' },
+      { name: '한국감성과학회', type: 'UX·감성 연구 학회', href: 'https://www.koses.or.kr/', note: '보정된 신뢰, 인지부하, 수용성, 사용자 경험 반응을 구조적으로 측정할 때 검토합니다.', acceptance: '3위 · 조건부', acceptanceBasis: '신뢰·부담 등 측정 구성과 표본 설계가 선명할 때 현실성이 생깁니다.' },
+      { name: '한국디자인문화학회지', type: '디자인 저널·학회', href: 'https://dcs.or.kr/', note: '생성형 AI 시대의 창작성, 포트폴리오 문화, 평가 규범으로 논의를 확장할 때 적합합니다.', acceptance: '2위 · 조건부 우선', acceptanceBasis: '평가 실험을 창작성·저작·포트폴리오 문화의 논점으로 설득력 있게 확장할 때 유리합니다.' },
     ],
   },
   {
@@ -53,10 +55,10 @@ const comparisons: StrategyComparison[] = [
     avoid: '기능·콘텐츠·말투 차이를 개인화 효과와 혼동하는 설계, 검정력이 낮은 학습효과 주장, 개인정보 범위가 불명확한 수집은 피합니다.',
     minimum: '모델·기능·콘텐츠·사용 시간은 동일하게 두고 정의된 규칙만 개인화합니다. 성인·대학생부터 모집해 사전 설문, 상호작용 흔적, 인터뷰를 결합하고 성적만이 아니라 통제감·부담·신뢰·자기설명·수정 행동을 결과로 봅니다.',
     venues: [
-      { name: 'HCI Korea', type: 'HCI 학술행사', href: 'https://hcikorea.org/', note: '개인화 에이전트의 신뢰, 주도권·통제, 프라이버시와 상호작용 UX를 중심에 둘 때 1순위 후보입니다.' },
-      { name: '한국교육공학회 · 교육공학연구', type: '교육공학 저널·학회', href: 'https://www.kset.or.kr/', note: '학습설계와 자기조절학습의 근거가 탄탄하고 교육적 적용이 중심일 때 적합합니다.' },
-      { name: '한국감성과학회', type: 'UX·감성 연구 학회', href: 'https://www.koses.or.kr/', note: '개인화가 만드는 신뢰·부담·수용성·정서 반응을 주요 결과로 다룰 때 검토합니다.' },
-      { name: 'Archives of Design Research (ADR)', type: '디자인 저널', href: 'https://www.aodr.org/', note: '학습 효과 비교보다 책임 있는 개인화 상호작용 프레임워크를 핵심 기여로 삼을 때 적합합니다.' },
+      { name: 'HCI Korea', type: 'HCI 학술행사', href: 'https://hcikorea.org/', note: '개인화 에이전트의 신뢰, 주도권·통제, 프라이버시와 상호작용 UX를 중심에 둘 때 1순위 후보입니다.', acceptance: '1위 · 상대적 우선', acceptanceBasis: '학습 효과를 과장하지 않고 개인화 UX·주도권·신뢰로 기여를 제한할 수 있을 때 가장 현실적입니다.' },
+      { name: '한국교육공학회 · 교육공학연구', type: '교육공학 저널·학회', href: 'https://www.kset.or.kr/', note: '학습설계와 자기조절학습의 근거가 탄탄하고 교육적 적용이 중심일 때 적합합니다.', acceptance: '2위 · 조건부 우선', acceptanceBasis: '개인화 규칙과 자기조절학습의 근거, 교육적 효과의 연구 설계가 충분할 때 우선합니다.' },
+      { name: '한국감성과학회', type: 'UX·감성 연구 학회', href: 'https://www.koses.or.kr/', note: '개인화가 만드는 신뢰·부담·수용성·정서 반응을 주요 결과로 다룰 때 검토합니다.', acceptance: '3위 · 조건부', acceptanceBasis: '신뢰·부담·수용성 측정이 주 결과이고 표본·척도 설계가 안정적일 때 검토합니다.' },
+      { name: 'Archives of Design Research (ADR)', type: '디자인 저널', href: 'https://www.aodr.org/', note: '학습 효과 비교보다 책임 있는 개인화 상호작용 프레임워크를 핵심 기여로 삼을 때 적합합니다.', acceptance: '4위 · 스트레치', acceptanceBasis: '개인화 로직을 넘어 디자인 프레임워크와 충분한 현장 증거를 제시해야 합니다.' },
     ],
   },
 ]
@@ -113,7 +115,9 @@ export function DissertationPublicationStrategyPanel() {
                   <li key={venue.href}>
                     <a href={venue.href} target="_blank" rel="noreferrer">{venue.name}</a>
                     <span>{venue.type}</span>
+                    <strong className="publication-strategy-acceptance">예상 채택 가능성 · {venue.acceptance}</strong>
                     <small>{venue.note}</small>
+                    <small className="publication-strategy-acceptance-basis">{venue.acceptanceBasis}</small>
                   </li>
                 ))}
               </ol>
@@ -122,7 +126,7 @@ export function DissertationPublicationStrategyPanel() {
         ))}
       </div>
 
-      <p className="publication-strategy-venue-note">위 순위는 현재 연구 주제와 방법의 <strong>적합성</strong>에 대한 추천이며 채택 가능성을 보장하지 않습니다. 투고 직전에는 각 공식 사이트에서 최신 마감, 심사 규정, 원고 양식과 색인 정보를 다시 확인합니다.</p>
+      <p className="publication-strategy-venue-note">위 순위는 현재 연구 주제와 방법의 <strong>적합성</strong>에 대한 추천이며 채택 가능성을 보장하지 않습니다. <strong>예상 채택 가능성</strong>은 공개된 통일 채택률을 뜻하지 않고, 현재 설계가 각 심사 맥락에 맞게 보완된다는 전제에서의 상대적 실행 판단입니다. 투고 직전에는 각 공식 사이트에서 최신 마감, 심사 규정, 원고 양식과 색인 정보를 다시 확인합니다.</p>
 
       <section className="publication-strategy-positioning" aria-labelledby="publication-strategy-positioning-title">
         <div>

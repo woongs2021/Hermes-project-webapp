@@ -197,7 +197,8 @@
 }
 
 .publication-strategy-venues span,
-.publication-strategy-venues small {
+.publication-strategy-venues small,
+.publication-strategy-acceptance {
   display: block;
 }
 
@@ -208,11 +209,25 @@
   line-height: 1.45;
 }
 
+.publication-strategy-acceptance {
+  width: fit-content;
+  margin-top: 7px;
+  color: var(--primary);
+  font-size: 0.73rem;
+  font-weight: 760;
+  letter-spacing: -0.01em;
+  line-height: 1.42;
+}
+
 .publication-strategy-venues small {
   margin-top: 3px;
   color: var(--muted-ink);
   font-size: 0.78rem;
   line-height: 1.58;
+}
+
+.publication-strategy-acceptance-basis {
+  color: color-mix(in srgb, var(--muted-ink) 82%, var(--ink));
 }
 
 .publication-strategy-venue-note {
