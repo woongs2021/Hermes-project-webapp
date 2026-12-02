@@ -16,7 +16,8 @@
 
 .publication-strategy-kicker,
 .publication-strategy-comparison header > p,
-.publication-strategy-route > p {
+.publication-strategy-route > p,
+.publication-strategy-label {
   margin: 0;
   color: var(--muted-ink);
   font-size: 0.72rem;
@@ -54,9 +55,46 @@
   line-height: 1.55;
 }
 
-.publication-strategy-priority strong {
+.publication-strategy-priority strong,
+.publication-strategy-criteria strong,
+.publication-strategy-positioning-content strong,
+.publication-strategy-checklist strong,
+.publication-strategy-note strong {
   color: var(--ink);
-  font-weight: 760;
+  font-weight: 720;
+}
+
+.publication-strategy-criteria,
+.publication-strategy-positioning,
+.publication-strategy-checklist {
+  display: grid;
+  grid-template-columns: minmax(154px, 0.28fr) minmax(0, 1fr);
+  gap: 20px;
+  padding: clamp(18px, 2.5vw, 26px) 0;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.publication-strategy-criteria {
+  border-top: 1px solid var(--stroke);
+}
+
+.publication-strategy-criteria h3,
+.publication-strategy-positioning h3,
+.publication-strategy-checklist h3 {
+  margin: 0;
+  font-size: 1rem;
+  letter-spacing: -0.035em;
+  line-height: 1.35;
+}
+
+.publication-strategy-criteria p,
+.publication-strategy-positioning-content > p,
+.publication-strategy-checklist > div:last-child > p {
+  max-width: 700px;
+  margin: 0;
+  color: var(--muted-ink);
+  font-size: 0.9rem;
+  line-height: 1.7;
 }
 
 .publication-strategy-comparisons {
@@ -111,6 +149,31 @@
   line-height: 1.68;
 }
 
+.publication-strategy-label {
+  margin: 0 0 5px;
+}
+
+.publication-strategy-positioning-content,
+.publication-strategy-checklist > div:last-child {
+  display: grid;
+  gap: 13px;
+}
+
+.publication-strategy-positioning ul,
+.publication-strategy-checklist ul {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.publication-strategy-positioning li::marker,
+.publication-strategy-checklist li::marker {
+  color: var(--primary);
+}
+
 .publication-strategy-route {
   display: grid;
   gap: 10px;
@@ -147,10 +210,6 @@
   line-height: 1.7;
 }
 
-.publication-strategy-note strong {
-  color: var(--ink);
-}
-
 @media (max-width: 820px) {
   .publication-strategy-comparisons {
     grid-template-columns: 1fr;
@@ -158,5 +217,12 @@
 
   .publication-strategy-comparison header {
     min-height: 0;
+  }
+
+  .publication-strategy-criteria,
+  .publication-strategy-positioning,
+  .publication-strategy-checklist {
+    grid-template-columns: 1fr;
+    gap: 10px;
   }
 }

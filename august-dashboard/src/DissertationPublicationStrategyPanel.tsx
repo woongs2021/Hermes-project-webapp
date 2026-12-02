@@ -3,32 +3,36 @@ import './dissertation-publication-strategy.css'
 type StrategyComparison = {
   idea: string
   title: string
-  reason: string
-  risk: string
-  strengthening: string
+  why: string
+  claim: string
+  avoid: string
+  minimum: string
 }
 
 const comparisons: StrategyComparison[] = [
   {
     idea: 'Idea 01',
     title: '교육자 AI 조교',
-    reason: '교육자 업무 맥락 → AI 협업 상호작용 → 디자인 원칙으로 이어지는 구조가 국내 디자인 저널에 가장 잘 맞습니다.',
-    risk: '사용자 접근 또는 프로토타입이 약하거나, 교육 효과를 과도하게 주장할 위험이 있습니다.',
-    strengthening: '성인 교육자·강사 8–15명을 대상으로 수업 자료, 질문 분류, 피드백 초안 등 구체적 업무 과업을 확보합니다. 로그·화면과 인터뷰를 함께 수집하고, 명확한 디자인 원칙을 산출합니다.',
+    why: '교육자 업무의 맥락, AI 협업 상호작용, 인터페이스의 신뢰·통제·책임 문제를 하나의 디자인 문제로 묶을 수 있어 국내 디자인 저널 설득력이 가장 높습니다. 성인 교육자·강사를 우선하면 미성년자 연구의 절차 부담은 낮아지지만, 참여 동의와 수업 자료·로그의 개인정보 보호는 여전히 설계해야 합니다.',
+    claim: '교육 효과나 AI의 교사 대체를 증명하는 대신, 구체적 업무 사용 장면에서 교사 주도 협업을 가능하게 하는 인터페이스 설계 요구를 도출한다.',
+    avoid: '제품 홍보처럼 보이는 서술, 일반적 만족도 설문, 작은 질적 표본을 학습 성과로 일반화하는 주장은 피합니다.',
+    minimum: '성인 교육자·강사 8–15명과 수업안·자료 변환·질문 분류·피드백 초안 중 2–4개 과업을 확보합니다. 과업 기반 프로토타입 세션에서 화면·로그·산출물 흔적과 인터뷰를 함께 수집하고, 수정·거절·불신 행동까지 분석해 4–6개의 디자인 원칙으로 정리합니다.',
   },
   {
     idea: 'Idea 03',
     title: 'AI 포트폴리오 투명성',
-    reason: '연구자가 제작한 A/B 아티팩트로 가장 빠르고 통제 가능하게 실행할 수 있습니다. 다만 선호도 조사가 되어서는 안 됩니다.',
-    risk: '검토 표본이 작거나 A/B 차이가 너무 자명하고, 결과가 주관성에 머무를 위험이 있습니다.',
-    strengthening: '투명성 UX 프레임워크(표시 시점, AI/인간 역할, 의사결정 이력, 책임·불확실성)를 먼저 정의합니다. 구조화된 검토 기준과 근거 기반 코멘트를 사용하고, 가능하면 2단계 전문가 검토를 설계합니다.',
+    why: '연구자 제작 A/B 아티팩트는 일정과 자원을 가장 빠르게 통제할 수 있고, 외부 포트폴리오의 권리·NDA 위험도 피합니다. 따라서 가장 빠른 완성 경로이지만, Idea 01의 참여자 접근 또는 프로토타입이 성립하지 않을 때에만 첫 논문이 됩니다.',
+    claim: 'AI 저작 여부를 판별하는 것이 아니라, 과정 증거가 기여·품질·권리 위험·불확실성에 관한 검토자의 질문과 판단을 더 구체화하는지 살핀다.',
+    avoid: '“A는 나쁘고 B는 좋다”는 이분법, 결과물 품질 차이, 단순 선호도 집계, 평가 기준을 선언하지 않은 혼합 검토자 역할은 피합니다. 실제 업무 성과·채용 결과·AI 사용의 진정성으로 일반화하지 않습니다.',
+    minimum: '연구자 제작 AX 프로젝트 시나리오 4개를 만듭니다. 결과물·브리프·기본 AI 공개는 같게, 과정 증거만 다르게 두고 이해 가능성·보정된 신뢰·책임/위험 인식·질문 구체성·불확실성으로 구조화해 검토합니다. 10명 이상은 탐색적 질적 검토로 한정하고, 가능하면 1단계 비평 후 개선, 2단계에서 별도 검토자 비교를 수행합니다.',
   },
   {
     idea: 'Idea 02',
     title: '학습자 에이전트',
-    reason: '장기적으로 Dissertation 확장성은 가장 크지만, 세 아이디어 중 운영 부담도 가장 높습니다.',
-    risk: '개인화 조건의 교란, 데이터·윤리·리크루팅 문제, 그리고 작은 표본으로 학습 효과를 주장하기 어려운 점이 핵심 위험입니다.',
-    strengthening: '기능·모델·콘텐츠는 동일하게 두고 개인화 규칙만 바꿉니다. 학습 효과 검증보다 경험 탐색으로 프레이밍하고, 우선 성인·대학생을 모집합니다. 성적 대신 신뢰·통제감·부담·수정 행동을 관찰합니다.',
+    why: '개인화 UX와 자기조절학습의 연결은 Dissertation 확장 축으로 매력적이지만, 세 아이디어 중 조건 통제가 가장 어렵습니다. 개인화 규칙, 개인정보 거버넌스, 운영 프로토콜이 준비되기 전에는 시작하지 않습니다.',
+    claim: '어떤 에이전트가 점수를 높이는가가 아니라, 어떤 개인화 조건과 패턴이 학습자의 주체성·신뢰·설명 이해·피드백 활용을 지원하거나 부담시키는지 밝힌다.',
+    avoid: '기능·콘텐츠·말투 차이를 개인화 효과와 혼동하는 설계, 검정력이 낮은 학습효과 주장, 개인정보 범위가 불명확한 수집은 피합니다.',
+    minimum: '모델·기능·콘텐츠·사용 시간은 동일하게 두고 정의된 규칙만 개인화합니다. 성인·대학생부터 모집해 사전 설문, 상호작용 흔적, 인터뷰를 결합하고 성적만이 아니라 통제감·부담·신뢰·자기설명·수정 행동을 결과로 봅니다.',
   },
 ]
 
@@ -47,6 +51,11 @@ export function DissertationPublicationStrategyPanel() {
         <span>장기 축 · Idea 02 학습자 에이전트</span>
       </p>
 
+      <section className="publication-strategy-criteria" aria-labelledby="publication-strategy-criteria-title">
+        <h3 id="publication-strategy-criteria-title">판단 기준</h3>
+        <p>순위는 참여자 접근·윤리·프로토타입·데이터 운영·일정의 <strong>실행 부담</strong>, 맥락적 사용자·디자인 문제와 상호작용·디자인 지식으로 이어지는 <strong>국내 디자인 저널 적합성</strong>, 그리고 연구 범위와 증거가 맞물려 과장 없이 방어되는 <strong>심사 방어력</strong>을 함께 저울질한 결과입니다.</p>
+      </section>
+
       <div className="publication-strategy-comparisons" aria-label="아이디어별 투고 판단">
         {comparisons.map((comparison) => (
           <article className="publication-strategy-comparison" key={comparison.idea}>
@@ -56,32 +65,66 @@ export function DissertationPublicationStrategyPanel() {
             </header>
             <dl>
               <div>
-                <dt>저널 적합성·실행 근거</dt>
-                <dd>{comparison.reason}</dd>
+                <dt>왜 이 순위인가</dt>
+                <dd>{comparison.why}</dd>
               </div>
               <div>
-                <dt>주요 위험</dt>
-                <dd>{comparison.risk}</dd>
+                <dt>심사에서 강한 주장</dt>
+                <dd>{comparison.claim}</dd>
               </div>
               <div>
-                <dt>최소 보강 조건</dt>
-                <dd>{comparison.strengthening}</dd>
+                <dt>피해야 할 주장 또는 약점</dt>
+                <dd>{comparison.avoid}</dd>
+              </div>
+              <div>
+                <dt>최소 연구 구성</dt>
+                <dd>{comparison.minimum}</dd>
               </div>
             </dl>
           </article>
         ))}
       </div>
 
+      <section className="publication-strategy-positioning" aria-labelledby="publication-strategy-positioning-title">
+        <div>
+          <p className="publication-strategy-label">Idea 01</p>
+          <h3 id="publication-strategy-positioning-title">추천 논문 포지셔닝</h3>
+        </div>
+        <div className="publication-strategy-positioning-content">
+          <ul aria-label="논문 제목 예시">
+            <li>교육자 업무 맥락에서의 생성형 AI 협업 인터페이스 디자인 요구사항 도출</li>
+            <li>수업 자료 및 피드백 업무에서 교사 주도 AI 협업의 신뢰·통제 경험에 관한 탐색</li>
+          </ul>
+          <p><strong>중심 주장.</strong> 교육자와 생성형 AI의 구체적 업무 협업에서 나타나는 확인·수정·거절의 행태를 분석하여, 교사 주도성과 책임 있는 통제를 지원하는 인터페이스 디자인 원칙을 제안한다.</p>
+        </div>
+      </section>
+
+      <section className="publication-strategy-checklist" aria-labelledby="publication-strategy-checklist-title">
+        <div>
+          <p className="publication-strategy-label">Go / no-go</p>
+          <h3 id="publication-strategy-checklist-title">결정 전 확인할 네 가지</h3>
+        </div>
+        <div>
+          <ul>
+            <li>실제 참여자 접근: 성인 교육자·강사 8–15명과 구체적 업무 과업을 확보할 수 있는가</li>
+            <li>프로토타입 준비도: 과업 기반 세션에 쓸 수 있는 사용 가능한 화면·흐름이 있는가</li>
+            <li>가용 연구 기간: 모집·세션·분석·수정까지의 일정이 현실적인가</li>
+            <li>목표 저널/심사 기준: 디자인 지식 기여와 증거 수준을 사전에 맞출 수 있는가</li>
+          </ul>
+          <p>네 가지가 모두 안정적이면 <strong>Idea 01</strong>을 선택합니다. 첫 두 조건이 불안정하고 시간이 제한되면, 프레임워크와 2단계 검토를 갖춘 <strong>Idea 03</strong>으로 전환합니다. <strong>Idea 02</strong>는 개인화 규칙·데이터 거버넌스·운영 프로토콜이 준비되기 전에는 시작하지 않습니다.</p>
+        </div>
+      </section>
+
       <footer className="publication-strategy-route">
         <p>Decision route</p>
         <ul>
-          <li>교육자 접근과 과업 기반 사용 장면 확보 가능 → Idea 01</li>
-          <li>짧은 시간 내 투고용 파일럿 필요 → Idea 03을 프레임워크·2단계 검토로 보강</li>
-          <li>Idea 02는 앞선 결과를 축적한 뒤 확장</li>
+          <li>교육자 접근, 사용 가능한 프로토타입, 구체적 과업 장면이 확보되면 → Idea 01</li>
+          <li>Idea 01의 접근 또는 프로토타입이 실현 불가능하고 일정이 짧으면 → Idea 03을 프레임워크·2단계 검토로 보강</li>
+          <li>개인화 규칙과 데이터 운영 조건이 갖춰진 뒤 → Idea 02를 Dissertation 확장 축으로 전개</li>
         </ul>
       </footer>
 
-      <p className="publication-strategy-note"><strong>보수적 결론.</strong> Idea 01이 가장 좋은 균형점입니다. Idea 01의 접근 또는 프로토타입이 실현 불가능할 때에만, 엄격한 프레임워크와 검토 설계를 적용한 Idea 03을 첫 논문으로 고려합니다.</p>
+      <p className="publication-strategy-note"><strong>보수적 결론.</strong> 가장 빨리 완성할 수 있는 것은 Idea 03이지만, 국내 디자인 저널 심사를 가장 설득하기 쉬운 선택은 교육자 접근·프로토타입·구체적 업무 과업이 가능한 경우의 Idea 01입니다.</p>
     </section>
   )
 }
