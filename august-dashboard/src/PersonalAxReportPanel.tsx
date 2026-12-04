@@ -359,7 +359,7 @@ export function PersonalAxReportPanel({ reportId, reportIds }: { reportId?: Pers
 
       <article className="personal-ax-report-article" id="personal-ax-report-print">
         <header>
-          <figure className="personal-ax-report-hero">
+          <figure className={`personal-ax-report-hero${report.id === 'gartner-ai-jobs-2030' ? ' personal-ax-report-hero--contain' : ''}`}>
             <img src={`${import.meta.env.BASE_URL}${report.heroImage}`} alt={report.heroAlt} />
           </figure>
           <p className="card-kicker">{report.eyebrow}</p>
@@ -400,6 +400,12 @@ export function PersonalAxReportPanel({ reportId, reportIds }: { reportId?: Pers
               {details.length > 0 ? <details className="personal-ax-report-more" open><summary>더 깊이 읽기</summary>{details.map((paragraph) => <p key={paragraph}>{highlightText(paragraph)}</p>)}</details> : null}
               {section.bullets ? <ul>{section.bullets.map((bullet) => <li key={bullet}>{highlightText(bullet)}</li>)}</ul> : null}
               {section.afterBulletsParagraphs?.map((paragraph) => <p key={paragraph}>{highlightText(paragraph)}</p>)}
+              {section.images?.map((image) => (
+                <figure className="personal-ax-report-inline-image" key={image.src}>
+                  <img src={`${import.meta.env.BASE_URL}${image.src}`} alt={image.alt} loading="lazy" decoding="async" />
+                  <figcaption>{image.caption}</figcaption>
+                </figure>
+              ))}
               {isDissertationReport && section.heading === '연구 설계: 인터뷰 → 프로토타입 → 4주 단일사례 사용' ? (
                 <div className="dissertation-method-map" aria-label="권장 연구 방법론 도표">
                   <p className="card-kicker">Recommended analysis plan</p>

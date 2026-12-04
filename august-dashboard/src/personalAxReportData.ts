@@ -57,6 +57,11 @@ export type PersonalAxReport = {
     paragraphs: string[]
     bullets?: string[]
     afterBulletsParagraphs?: string[]
+    images?: Array<{
+      src: string
+      alt: string
+      caption: string
+    }>
   }>
   sources: ReportSource[]
   /** Optional additive content for newly added reports; current reports omit it. */
@@ -758,8 +763,8 @@ export const personalAxReports: PersonalAxReport[] = [
     eyebrow: 'Primary-source forecast review · published 10 Nov 2026',
     title: 'AI가 2030년까지 순증 170만 개의 일을 만든다는 예측은, “일자리가 늘어난다”보다 과업과 채용의 전환을 먼저 읽어야 한다',
     dek: 'Gartner의 2026년 공개 보도자료는 전 세계적으로 1,060만 개의 일자리가 생기고 890만 개가 사라져 순증 170만 개가 될 것으로 전망한다. 이 리포트는 수치의 의미, 산업별 비대칭, 채용 지연과 직무 변형을 분리해 읽는다.',
-    heroImage: 'assets/personal-ax-reports/gartner-ai-jobs-2030-hero.svg',
-    heroAlt: 'AI로 인해 생기는 일자리 1,060만 개와 사라지는 일자리 890만 개, 2030년 순증 170만 개를 대비한 자체 제작 데이터 시각화.',
+    heroImage: 'assets/personal-ax-reports/gartner-ai-jobs-2030/gartner-jobs-chart.jpg',
+    heroAlt: 'Gartner의 2025년부터 2030년까지 전 세계 누적 일자리 생성·상실과 채용 지연 전망을 보여 주는 그래프.',
     sections: [
       {
         heading: '공개 원문이 실제로 말하는 것',
@@ -771,6 +776,13 @@ export const personalAxReports: PersonalAxReport[] = [
           '핵심 수치: 새 일자리 1,060만 · 사라지는 일자리 890만 · 순증 170만.',
           '직무 변형: 전 세계 노동자 4억 3,550만 명, 20% 초과라는 Gartner 전망.',
           '해석 경계: 순증은 개인·직군·국가의 고용 안전을 보장하는 수치가 아니다.',
+        ],
+        images: [
+          {
+            src: 'assets/personal-ax-reports/gartner-ai-jobs-2030/stage-speaker.jpg',
+            alt: '보랏빛 무대 배경 앞에서 발표 중인 연사.',
+            caption: 'Gartner 전망을 소개하는 발표 장면 · Chris 제공 이미지',
+          },
         ],
       },
       {
@@ -813,12 +825,12 @@ export const personalAxReports: PersonalAxReport[] = [
         heading: '근거의 범위와 대표 이미지의 사용 경계',
         paragraphs: [
           '이번 리포트의 1차 근거는 Gartner의 공개 보도자료다. 제목·발행일·집계 수치·산업별 전망·인용문은 원문으로 확인했다. 다만 공개 페이지에는 예측 모형, 기초 데이터, 시나리오 가정, 국가·직업별 세부 산식이 충분히 공개되어 있지 않다. 그러므로 이 페이지는 Gartner의 전망을 정확히 소개하고 해석의 질문을 정리하는 용도이지, 전망 자체를 독립적으로 재현·검증한 연구는 아니다.',
-          'Gartner 원문에는 Figure 1 이미지가 포함되어 있으나, 공개 링크로 접근된다는 사실만으로 제3자 웹앱에서의 재게시·캡처 사용 허가가 확인되는 것은 아니다. 그래서 이 페이지의 메인 이미지는 원본 Figure 1을 캡처하거나 재현하지 않고, 공개된 집계 수치만 사용해 새로 만든 편집 시각화로 구성했다. 원문 Figure 1은 아래 출처 링크에서 확인할 수 있으며, 해당 이미지를 공개 사이트에 쓰려면 Gartner의 명시적 재사용 허가를 별도로 받아야 한다.',
+          '이 리포트에는 Chris가 제공한 Gartner 그래프 이미지와 발표 현장 사진을 순서대로 배치했다. 그래프는 보도자료의 원 수치·범위(중국과 인도를 제외한 전 세계, 일자리 생성·상실의 누적 합계, 채용 지연)를 읽는 1차 시각 근거이며, 사진은 이 전망이 발표되는 맥락을 보완한다. 두 이미지는 수치 자체의 독립 검증 자료가 아니므로, 판단의 근거는 아래 Gartner 원문 링크와 본문의 범위·한계 설명으로 함께 확인해야 한다.',
         ],
         bullets: [
           '확인 범위: 공개 보도자료 원문. 별도 유료 리서치·방법론 문서는 확인하지 않았다.',
           '주의: 예측치는 미래의 실제 고용 결과나 개별 직무의 인과 효과를 확정하지 않는다.',
-          '이미지: 자체 제작 시각화이며 Gartner Figure 1의 스크린샷·복제본이 아니다.',
+          '이미지: Chris가 제공한 Gartner 그래프와 발표 현장 사진을 순서대로 배치했으며, 출처 링크와 함께 읽는다.',
         ],
       },
     ],

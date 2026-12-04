@@ -9894,6 +9894,39 @@
   object-fit: cover;
 }
 
+.personal-ax-report-hero--contain {
+  background: #fff;
+}
+
+.personal-ax-report-hero--contain img {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.personal-ax-report-inline-image {
+  width: min(100%, 600px);
+  margin: 28px auto 0;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--stroke) 82%, transparent);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.personal-ax-report-inline-image img {
+  display: block;
+  width: 100%;
+  max-height: 640px;
+  object-fit: contain;
+  background: #f0eef4;
+}
+
+.personal-ax-report-inline-image figcaption {
+  padding: 10px 12px;
+  color: var(--muted-ink);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
 .personal-ax-report-article h3 {
   max-width: 720px;
   margin: 10px 0 16px;
