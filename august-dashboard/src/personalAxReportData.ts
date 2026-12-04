@@ -1,4 +1,4 @@
-export type PersonalAxReportId = 'ai-research' | 'design-research' | 'ax-trends' | 'package-design' | 'design-education' | 'designer-ai-exposure' | 'threads-content' | 'dissertation' | 'dissertation-idea-2' | 'dissertation-idea-3'
+export type PersonalAxReportId = 'ai-research' | 'design-research' | 'ax-trends' | 'package-design' | 'design-education' | 'designer-ai-exposure' | 'gartner-ai-jobs-2030' | 'threads-content' | 'dissertation' | 'dissertation-idea-2' | 'dissertation-idea-3'
 
 export type ReportSource = {
   title: string
@@ -750,6 +750,80 @@ export const personalAxReports: PersonalAxReport[] = [
       { title: 'A Comparison of Thematic Analysis by Large Language Models and Junior UX Researchers in Early UX Problem Definition', href: 'https://doi.org/10.31678/sdc118.6', access: '초록·메타데이터 확인' },
       { title: 'A study on learner-led curriculum design for generative AI-based design education', href: 'https://www.riss.kr/link?id=A110252120', access: '초록·메타데이터 확인' },
       { title: 'Oversight in Action: Experiences with Instructor-Moderated LLM Responses in an Online Discussion Forum', href: 'https://dl.acm.org/doi/10.1145/3716640.3716651', access: '초록·메타데이터 확인' },
+    ],
+  },
+  {
+    id: 'gartner-ai-jobs-2030',
+    label: 'Gartner 2030 고용',
+    eyebrow: 'Primary-source forecast review · published 10 Nov 2026',
+    title: 'AI가 2030년까지 순증 170만 개의 일을 만든다는 예측은, “일자리가 늘어난다”보다 과업과 채용의 전환을 먼저 읽어야 한다',
+    dek: 'Gartner의 2026년 공개 보도자료는 전 세계적으로 1,060만 개의 일자리가 생기고 890만 개가 사라져 순증 170만 개가 될 것으로 전망한다. 이 리포트는 수치의 의미, 산업별 비대칭, 채용 지연과 직무 변형을 분리해 읽는다.',
+    heroImage: 'assets/personal-ax-reports/gartner-ai-jobs-2030-hero.svg',
+    heroAlt: 'AI로 인해 생기는 일자리 1,060만 개와 사라지는 일자리 890만 개, 2030년 순증 170만 개를 대비한 자체 제작 데이터 시각화.',
+    sections: [
+      {
+        heading: '공개 원문이 실제로 말하는 것',
+        paragraphs: [
+          'Gartner는 2026년 11월 10일 공개한 보도자료에서 AI가 2030년까지 전 세계에서 새 일자리 1,060만 개를 만들고 890만 개를 없애며, 결과적으로 순 170만 개의 일자리가 늘어날 것으로 전망했다. 이 숫자는 관측된 고용통계가 아니라 Gartner의 미래 예측이며, 국가·직업·기업별 실제 결과를 뜻하지 않는다.',
+          '원문은 순증만으로 변화를 설명하지 않는다. 2030년까지 전 세계 노동자 중 0.4~1.8%가 AI에 직접 기인한 일자리 상실을 겪을 수 있고, 20%를 조금 넘는 노동자—4억 3,550만 명—가 업무 내용, 수행 방식, 책임 경계의 변화를 겪을 것으로 제시한다. 따라서 “총고용은 순증”과 “많은 사람이 지금 하던 일을 다르게 하게 됨”은 동시에 성립한다.',
+        ],
+        bullets: [
+          '핵심 수치: 새 일자리 1,060만 · 사라지는 일자리 890만 · 순증 170만.',
+          '직무 변형: 전 세계 노동자 4억 3,550만 명, 20% 초과라는 Gartner 전망.',
+          '해석 경계: 순증은 개인·직군·국가의 고용 안전을 보장하는 수치가 아니다.',
+        ],
+      },
+      {
+        heading: '고용 상실과 ‘채용하지 않은 자리’를 섞지 않기',
+        paragraphs: [
+          'Gartner는 2026년에 경영진이 새 자리 130만 개의 생성을 미뤘고, 같은 해 220만 개의 일자리가 사라졌으며 160만 개가 생겼다고 적는다. 또 2030년까지 누적 500만 명이 새 자리의 생성 지연을 경험할 것으로 전망한다. 여기서 중요한 구분은 지연된 일자리가 곧바로 없어진 일자리는 아니라는 점이다. 원문도 deferred jobs를 “만들어지지 않은 자리”로 설명하며, 실직·해고와 같은 범주로 두지 않는다.',
+          '이 구분은 디자인·제품 조직에도 실무적으로 중요하다. 팀이 AI로 반복 제작 시간을 줄였을 때 그 절감이 채용 보류, 역할 재설계, 외주 축소, 신규 서비스 실험 중 어디로 이어지는지는 기업의 수요와 운영 선택에 달려 있다. 기술 노출도나 도입 사실 하나만으로 감원 효과를 단정하면 채용과 노동시장에 대한 판단을 흐릴 수 있다.',
+        ],
+        bullets: [
+          '채용 지연은 “사라진 직무”와 같은 지표가 아니다.',
+          '직접 상실, 신규 채용 보류, 과업 재배치, 생산성 이익의 배분을 별도로 추적한다.',
+          '조직의 질문: 절감된 시간을 감축이 아니라 품질·사용자 조사·교육에 다시 투자하는가?',
+        ],
+      },
+      {
+        heading: '산업별로 같은 AI라도 결과는 다르다',
+        paragraphs: [
+          '보도자료는 자산집약 산업, 공공부문, 기술 산업을 나누어 전망한다. 자산집약 산업은 2030년까지 일자리 640만 개 생성과 600만 개 상실, 공공부문은 40만 개 생성과 90만 개 상실, 기술 산업은 190만 개 생성과 40만 개 상실로 제시된다. 기술 산업에서는 약 70%의 노동력이 높은 AI 노출을 보인다고 Gartner는 적는다.',
+          '이 수치는 “기술 산업이면 모두 안전하다”거나 “공공부문이면 모두 대체된다”는 뜻이 아니다. Gartner도 AI 영향이 지역·직무 기능·산업에 불균등하게 분포한다고 경고한다. 특히 이 공개 보도자료는 한국의 디자인 직군, 그래픽 디자이너, UX 리서처처럼 세분된 직업별 전망을 제공하지 않는다. 디자인의 고용 결론으로 곧바로 환산해서는 안 된다.',
+        ],
+        bullets: [
+          '자산집약 산업: 생성 640만 · 상실 600만.',
+          '공공부문: 생성 40만 · 상실 90만.',
+          '기술 산업: 생성 190만 · 상실 40만 · 높은 AI 노출 약 70%라는 Gartner 전망.',
+        ],
+      },
+      {
+        heading: '디자인·UX 리더가 가져갈 실용적 해석',
+        paragraphs: [
+          '이 예측을 디자인 조직의 “인원수 전망”으로 옮기기보다, 과업과 책임의 지도부터 다시 그리는 편이 정확하다. 반복 리사이즈·버전 제작·초안 정리처럼 규격화하기 쉬운 작업, AI가 초안을 보조하되 사람이 검증해야 하는 작업, 사용자 맥락·브랜드 판단·접근성·권리·최종 승인을 사람이 책임질 작업을 분리한다. 이 지도는 자동화 대상 목록이 아니라, 어떤 판단과 학습이 사라지면 장기 품질이 약해지는지 확인하는 장치다.',
+          '특히 주니어가 초안 제작과 피드백을 통해 배우던 경로를 보호해야 한다. 산출물만 빨라지고 비교·반려·수정 이유를 배우지 못하면, 팀은 단기 생산성은 얻어도 중장기 판단력을 잃을 수 있다. 작은 파일럿 하나를 정해 재작업, 승인 지연, 리뷰 부담, 주니어의 판단 공백 중 하나만 관찰하고, 자동화로 절감한 시간을 어디에 재투자할지 먼저 합의하는 접근이 현실적이다.',
+        ],
+        bullets: [
+          '과업 지도: 자동화 가능 · AI 보조 · 인간 책임의 세 층으로 분류한다.',
+          '운영 지표: 생산량만이 아니라 재작업·승인 지연·품질 검수·학습 기회를 함께 본다.',
+          '인력 판단: 하나의 전망 수치를 채용·감원 결정의 근거로 단독 사용하지 않는다.',
+        ],
+      },
+      {
+        heading: '근거의 범위와 대표 이미지의 사용 경계',
+        paragraphs: [
+          '이번 리포트의 1차 근거는 Gartner의 공개 보도자료다. 제목·발행일·집계 수치·산업별 전망·인용문은 원문으로 확인했다. 다만 공개 페이지에는 예측 모형, 기초 데이터, 시나리오 가정, 국가·직업별 세부 산식이 충분히 공개되어 있지 않다. 그러므로 이 페이지는 Gartner의 전망을 정확히 소개하고 해석의 질문을 정리하는 용도이지, 전망 자체를 독립적으로 재현·검증한 연구는 아니다.',
+          'Gartner 원문에는 Figure 1 이미지가 포함되어 있으나, 공개 링크로 접근된다는 사실만으로 제3자 웹앱에서의 재게시·캡처 사용 허가가 확인되는 것은 아니다. 그래서 이 페이지의 메인 이미지는 원본 Figure 1을 캡처하거나 재현하지 않고, 공개된 집계 수치만 사용해 새로 만든 편집 시각화로 구성했다. 원문 Figure 1은 아래 출처 링크에서 확인할 수 있으며, 해당 이미지를 공개 사이트에 쓰려면 Gartner의 명시적 재사용 허가를 별도로 받아야 한다.',
+        ],
+        bullets: [
+          '확인 범위: 공개 보도자료 원문. 별도 유료 리서치·방법론 문서는 확인하지 않았다.',
+          '주의: 예측치는 미래의 실제 고용 결과나 개별 직무의 인과 효과를 확정하지 않는다.',
+          '이미지: 자체 제작 시각화이며 Gartner Figure 1의 스크린샷·복제본이 아니다.',
+        ],
+      },
+    ],
+    sources: [
+      { title: 'Gartner Forecasts Artificial Intelligence Will Drive a Net Increase of 1.7 Million Jobs by 2030', href: 'https://www.gartner.com/en/newsroom/press-releases/2026-11-10-gartner-forecasts-artificial-intelligence-will-drive-a-net-increase-of-1-7-million-jobs-by-2030', access: '원문 확인' },
     ],
   },
 ]

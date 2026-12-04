@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">2030년 AI 일자리 변화: 생성 1,060만, 소멸 890만, 순증 170만</title>
+  <desc id="desc">따뜻한 종이 질감의 바탕에서 일자리 생성과 소멸의 균형, 그리고 순증을 보여 주는 자체 제작 데이터 시각화</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8F5EF"/><stop offset="1" stop-color="#E8E3D8"/></linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#163B5A"/><stop offset="1" stop-color="#2A6280"/></linearGradient>
+    <linearGradient id="gain" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#E46F4F"/><stop offset="1" stop-color="#BD4432"/></linearGradient>
+    <linearGradient id="loss" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9DB9C7"/><stop offset="1" stop-color="#5C8598"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#163B5A" flood-opacity=".16"/></filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#173B59" stroke-opacity=".10"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#paper)"/>
+  <path d="M0 0h1600v205c-284 55-498 33-698-43C677 85 436 81 0 210Z" fill="#FFFDF9" opacity=".85"/>
+  <rect x="88" y="118" width="1424" height="646" rx="42" fill="#FEFCF7" fill-opacity=".70" stroke="#173B59" stroke-opacity=".12"/>
+  <rect x="126" y="153" width="610" height="574" rx="28" fill="url(#grid)"/>
+  <text x="162" y="218" fill="#163B5A" font-family="Pretendard, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="1.8">GARTNER · WORLDWIDE FORECAST · 2030</text>
+  <text x="162" y="278" fill="#163B5A" font-family="Pretendard, Arial, sans-serif" font-size="42" font-weight="700">AI가 바꾸는 일의 균형</text>
+  <text x="162" y="322" fill="#496577" font-family="Pretendard, Arial, sans-serif" font-size="23">공개 보도자료의 집계 수치를 바탕으로 다시 그린 해석 시각</text>
+  <line x1="172" y1="604" x2="678" y2="604" stroke="#173B59" stroke-opacity=".22" stroke-width="3"/>
+  <rect x="218" y="374" width="126" height="230" rx="20" fill="url(#gain)" filter="url(#shadow)"/>
+  <rect x="432" y="410" width="126" height="194" rx="20" fill="url(#loss)" filter="url(#shadow)"/>
+  <text x="281" y="455" text-anchor="middle" fill="#FFFDF9" font-family="Pretendard, Arial, sans-serif" font-size="46" font-weight="800">10.6</text>
+  <text x="281" y="493" text-anchor="middle" fill="#FFFDF9" font-family="Pretendard, Arial, sans-serif" font-size="20" font-weight="600">million</text>
+  <text x="495" y="484" text-anchor="middle" fill="#FFFDF9" font-family="Pretendard, Arial, sans-serif" font-size="46" font-weight="800">8.9</text>
+  <text x="495" y="522" text-anchor="middle" fill="#FFFDF9" font-family="Pretendard, Arial, sans-serif" font-size="20" font-weight="600">million</text>
+  <text x="281" y="648" text-anchor="middle" fill="#163B5A" font-family="Pretendard, Arial, sans-serif" font-size="24" font-weight="700">새로 생기는 일</text>
+  <text x="495" y="648" text-anchor="middle" fill="#163B5A" font-family="Pretendard, Arial, sans-serif" font-size="24" font-weight="700">사라지는 일</text>
+  <path d="M706 548h91" stroke="#E46F4F" stroke-width="6" stroke-linecap="round"/>
+  <path d="m779 528 22 20-22 20" fill="none" stroke="#E46F4F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1078" cy="432" r="216" fill="url(#ink)" filter="url(#shadow)"/>
+  <circle cx="1078" cy="432" r="171" fill="none" stroke="#FFFDF9" stroke-opacity=".34" stroke-width="2"/>
+  <path d="M1078 216v432M862 432h432" stroke="#FFFDF9" stroke-opacity=".18" stroke-width="2"/>
+  <text x="1078" y="394" text-anchor="middle" fill="#F7F3EB" font-family="Pretendard, Arial, sans-serif" font-size="29" font-weight="700">NET CHANGE BY 2030</text>
+  <text x="1078" y="487" text-anchor="middle" fill="#F7F3EB" font-family="Pretendard, Arial, sans-serif" font-size="102" font-weight="800">+1.7M</text>
+  <text x="1078" y="535" text-anchor="middle" fill="#D5E4E8" font-family="Pretendard, Arial, sans-serif" font-size="25" font-weight="600">순증 전망</text>
+  <rect x="1328" y="218" width="126" height="126" rx="63" fill="#F0E5D5"/>
+  <path d="M1370 281h41M1391 260v42" stroke="#E46F4F" stroke-width="7" stroke-linecap="round"/>
+  <text x="1298" y="668" fill="#163B5A" font-family="Pretendard, Arial, sans-serif" font-size="24" font-weight="700">핵심은 순증만이 아니다.</text>
+  <text x="1298" y="706" fill="#496577" font-family="Pretendard, Arial, sans-serif" font-size="22">직업의 수와 과업의 변화는</text>
+  <text x="1298" y="738" fill="#496577" font-family="Pretendard, Arial, sans-serif" font-size="22">서로 다른 질문으로 읽어야 한다.</text>
+  <text x="126" y="818" fill="#627988" font-family="Pretendard, Arial, sans-serif" font-size="18">Source: Gartner press release, 2026-11-10 · Original editorial visualization, not a reproduction of Gartner Figure 1</text>
+</svg>
