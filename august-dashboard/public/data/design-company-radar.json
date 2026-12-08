@@ -682,6 +682,26 @@
         "Guidelines",
         "Packaging"
       ]
+    },
+    {
+      "id": "global-motto",
+      "priorityRank": 36,
+      "name": "Motto",
+      "scope": "Global",
+      "country": "United States",
+      "companyType": "brand_design_agency",
+      "companyTypeKo": "브랜드 전략·디자인 스튜디오",
+      "designFocusKo": "브랜드 전략과 아이덴티티, 디지털 접점을 연결해 브랜드 전환을 다루는 독립 디자인 스튜디오다.",
+      "whyNowKo": "공개 Work 아카이브에서 전략과 시각적 실행을 분리하지 않고 연결한 사례를 살펴볼 수 있어, 브랜드 시스템과 디지털 브랜드 경험을 함께 학습하기 좋다.",
+      "rankRationaleKo": "브랜드 구축 역량과 작업 범위는 뚜렷하나, 이번 보편적 명성 기준에서는 공개 사례의 장기 축적과 지속적 영향력을 보수적으로 평가해 후속 관찰 우선순위에 배치했다.",
+      "officialUrl": "https://wearemotto.com/work",
+      "evidenceUrl": "https://wearemotto.com/about",
+      "tags": [
+        "Brand strategy",
+        "Brand identity",
+        "Digital experience",
+        "Independent studio"
+      ]
     }
   ]
 }
