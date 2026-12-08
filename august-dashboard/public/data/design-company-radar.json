@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T03:35:33Z",
+  "generatedAt": "2026-12-08T01:07:30.925Z",
   "sourcePolicy": "공개된 공식 회사·디자인 조직 페이지와 독립 디자인 업계 자료를 우선 사용한 디자인 회사 레이더다. 순위는 기업 규모나 지역 적합도가 아니라 디자인사·문화적 영향력과 지속성, 국제적 동료·업계 인정, 대표 작업의 범위와 질, 현재의 영향력을 균형 있게 반영한 큐레이션 판단이다.",
   "items": [
     {
@@ -641,6 +641,46 @@
         "Internal branding",
         "Design teams",
         "Global network"
+      ]
+    },
+    {
+      "id": "kr-dminusone",
+      "priorityRank": 34,
+      "name": "D-1 (디마이너스원)",
+      "scope": "Korea",
+      "country": "South Korea",
+      "companyType": "creative_agency",
+      "companyTypeKo": "크리에이티브 에이전시",
+      "designFocusKo": "브랜드 커뮤니케이션의 개념과 아트디렉션을 바탕으로 캠페인과 오리지널 콘텐츠를 전개하는 서울 기반 크리에이티브 에이전시다.",
+      "whyNowKo": "더 나은 내일이라는 장기 관점을 채용, 인사이드 스토리, 작업 공개 방식에 연결하는 브랜드 태도와 실행 구조를 관찰하기 좋다.",
+      "rankRationaleKo": "브랜드 경험을 시각 결과물에만 한정하지 않고 메시지, 콘텐츠, 조직 문화의 접점까지 설계하는 국내 크리에이티브 실무 사례로서 학습 가치가 있다.",
+      "officialUrl": "https://www.dminusone.com/",
+      "evidenceUrl": "https://www.dminusone.com/work",
+      "tags": [
+        "Creative direction",
+        "Brand communication",
+        "Campaign",
+        "Content"
+      ]
+    },
+    {
+      "id": "global-order",
+      "priorityRank": 35,
+      "name": "Order",
+      "scope": "Global",
+      "country": "United States",
+      "companyType": "design_agency",
+      "companyTypeKo": "독립 디자인 에이전시",
+      "designFocusKo": "브랜드 전략, 네이밍, 아이덴티티, 가이드라인, 패키지, 디지털을 하나의 시스템으로 연결하는 독립 디자인 스튜디오다.",
+      "whyNowKo": "동일한 포트폴리오 안에서 아이덴티티와 가이드라인, 웹, 모션, 패키지의 결합 방식을 명시적으로 비교할 수 있다.",
+      "rankRationaleKo": "브랜드 시스템을 매체별 산출물이 아니라 확장 가능한 운영 언어로 다루는 사례가 Design DNA와 제품 브랜드 경험 학습에 유효하다.",
+      "officialUrl": "https://order.design/",
+      "evidenceUrl": "https://order.design/",
+      "tags": [
+        "Brand strategy",
+        "Identity",
+        "Guidelines",
+        "Packaging"
       ]
     }
   ]
