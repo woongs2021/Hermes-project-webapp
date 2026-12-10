@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T01:08:33.000Z",
+  "generatedAt": "2026-12-10T00:00:00.000Z",
   "sourcePolicy": "공개된 공식 회사·디자인 조직 페이지와 독립 디자인 업계 자료를 우선 사용한 디자인 회사 레이더다. 순위는 기업 규모나 지역 적합도가 아니라 디자인사·문화적 영향력과 지속성, 국제적 동료·업계 인정, 대표 작업의 범위와 질, 현재의 영향력을 균형 있게 반영한 큐레이션 판단이다.",
   "items": [
     {
@@ -740,6 +740,46 @@
         "Brand communication",
         "Campaign",
         "Creative direction",
+        "Independent agency"
+      ]
+    },
+    {
+      "id": "kr-swna",
+      "priorityRank": 39,
+      "name": "SWNA",
+      "scope": "Korea",
+      "country": "South Korea",
+      "companyType": "design_studio",
+      "companyTypeKo": "브랜드·그래픽 디자인 스튜디오",
+      "designFocusKo": "브랜드 아이덴티티와 그래픽, 디지털·공간 접점을 연결하는 서울 기반 독립 디자인 스튜디오다.",
+      "whyNowKo": "브랜드의 핵심 표현을 단일 로고가 아닌 여러 물리·디지털 접점에서 일관되게 운영하는 방식을 비교하기 좋다.",
+      "rankRationaleKo": "공식 포트폴리오를 가진 국내 독립 스튜디오로서, 브랜드 시스템의 시각적 밀도와 매체 확장 방식을 학습할 가치가 있어 후속 관찰 우선순위에 배치했다.",
+      "officialUrl": "https://swna.co.kr/",
+      "evidenceUrl": "https://swna.co.kr/",
+      "tags": [
+        "Brand identity",
+        "Graphic design",
+        "Digital",
+        "Independent studio"
+      ]
+    },
+    {
+      "id": "global-uncommon",
+      "priorityRank": 40,
+      "name": "Uncommon",
+      "scope": "Global",
+      "country": "United Kingdom",
+      "companyType": "creative_agency",
+      "companyTypeKo": "독립 크리에이티브 에이전시",
+      "designFocusKo": "브랜드 전략과 크리에이티브 디렉션, 캠페인·콘텐츠를 결합해 브랜드의 대중적 표현과 행동을 설계하는 런던 기반 독립 에이전시다.",
+      "whyNowKo": "브랜드 시스템이 아이덴티티 가이드에 머물지 않고 캠페인·콘텐츠·대중 참여의 실행 언어로 번역되는 방식을 살펴보기 좋다.",
+      "rankRationaleKo": "공식 사례를 통해 브랜드 태도와 창의적 실행의 연결을 관찰할 수 있는 해외 독립 에이전시이나, 이 레이더에서는 장기 비교를 위한 후속 학습 우선순위로 보수적으로 배치했다.",
+      "officialUrl": "https://uncommon.london/",
+      "evidenceUrl": "https://uncommon.london/",
+      "tags": [
+        "Brand strategy",
+        "Creative direction",
+        "Campaign",
         "Independent agency"
       ]
     }
