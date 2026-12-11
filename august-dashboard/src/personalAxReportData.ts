@@ -1,4 +1,4 @@
-export type PersonalAxReportId = 'ai-research' | 'design-research' | 'ax-trends' | 'package-design' | 'design-education' | 'designer-ai-exposure' | 'gartner-ai-jobs-2030' | 'threads-content' | 'dissertation' | 'dissertation-idea-2' | 'dissertation-idea-3'
+export type PersonalAxReportId = 'ai-research' | 'design-research' | 'ax-trends' | 'package-design' | 'design-education' | 'designer-ai-exposure' | 'gartner-ai-jobs-2030' | 'threads-content' | 'agent-comparison-korea' | 'dissertation' | 'dissertation-idea-2' | 'dissertation-idea-3'
 
 export type ReportSource = {
   title: string
@@ -64,6 +64,8 @@ export type PersonalAxReport = {
     }>
   }>
   sources: ReportSource[]
+  /** Reader-visible statement of the evidence basis; included in rendered and downloaded reports. */
+  evidenceNote?: string
   /** Optional additive content for newly added reports; current reports omit it. */
   prompts?: string[]
   marketTimeline?: MarketTimeline
@@ -755,6 +757,77 @@ export const personalAxReports: PersonalAxReport[] = [
       { title: 'A Comparison of Thematic Analysis by Large Language Models and Junior UX Researchers in Early UX Problem Definition', href: 'https://doi.org/10.31678/sdc118.6', access: '초록·메타데이터 확인' },
       { title: 'A study on learner-led curriculum design for generative AI-based design education', href: 'https://www.riss.kr/link?id=A110252120', access: '초록·메타데이터 확인' },
       { title: 'Oversight in Action: Experiences with Instructor-Moderated LLM Responses in an Online Discussion Forum', href: 'https://dl.acm.org/doi/10.1145/3716640.3716651', access: '초록·메타데이터 확인' },
+    ],
+  },
+  {
+    id: 'agent-comparison-korea',
+    label: '에이전트 비교',
+    eyebrow: 'Product-position comparison · Korea App Store listings checked 2026-12-08',
+    title: '한국에 도착한 능동형 에이전트 3종: 무엇을 맡기고, 어디에서 사람이 남아야 하나',
+    dek: 'Hermes, Meta Muse, Claude Duet을 모델 지능의 우열이 아니라 맡길 일과 운영 방식, 연결 범위와 사람의 승인 지점으로 비교한다.',
+    heroImage: 'assets/personal-ax-reports/ax-trends-cubes-hero.jpg',
+    heroAlt: '반투명한 입체 큐브가 연결된 추상 이미지.',
+    evidenceNote: '이 비교는 공식 제품 페이지·한국 App Store 등록 정보와 공식 Hermes 문서를 바탕으로 한 제품 포지션 비교입니다. 독립적인 성능 또는 보안 벤치마크가 아닙니다.',
+    sections: [
+      {
+        heading: '확인 범위: 한국 App Store의 출시, 기능 전체의 보장은 아니다',
+        paragraphs: [
+          'Meta Muse와 Claude Duet by Anthropic의 한국 App Store 등록을 2026년 12월 8일 기준으로 확인했다. 두 등록 정보는 모두 2026년 12월 9일 출시·현재 버전을 표시한다. Meta Muse는 버전 19.1, Claude Duet은 버전 1.261208.8로 표시되어 있다.',
+          '이 글은 각 공급사가 등록 정보와 공식 문서에서 설명한 제품 위치를 비교한다. App Store 등록은 한국 스토어의 출시 표기와 공급사 설명을 확인하는 근거일 뿐, 모든 기능의 현지 제공·성능·보안·연결 상태를 독립적으로 검증한 결과는 아니다. Hermes는 공식 문서상 오픈소스 AI 에이전트 프레임워크이며, 한국 App Store 출시나 소비자용 모바일 개인 비서로 해석하지 않는다.',
+        ],
+      },
+      {
+        heading: '세 제품의 서로 다른 자리',
+        paragraphs: [
+          'Hermes는 터미널·메시징·IDE에서 작동하고 여러 클라우드·로컬 제공자를 선택할 수 있는 구성 가능한 운영자 프레임워크다. 공식 문서는 스킬·메모리, 다중 플랫폼 게이트웨이, 격리 프로필, 플러그인·MCP·사용자 도구를 설명한다. 따라서 팀은 연결 대상과 실행 규칙을 직접 설계하는 쪽에 가깝다.',
+          'Meta의 App Store 등록은 Muse를 개인 생활의 위임을 돕는 개인 에이전트로 설명한다. 사용자가 승인한 이메일·캘린더·소셜·건강·금융 앱 연결을 바탕으로 조사, 비교, 조율, 예약을 수행하고 앱을 닫은 뒤에도 계속 일할 수 있으며 활동을 기록한다고 공급사는 적는다. Claude Duet의 등록은 아침 브리핑, 회의 준비, 리서치·문서 같은 장기 작업, Slack 등 업무 도구 신호를 다루는 능동형 업무 동반자를 표방한다. 메모리·Skills·커넥터, 클라우드 컴퓨터와 선택적 브라우저 인계, 하나의 연속 스레드가 그 운영 모델의 중심이다.',
+        ],
+        bullets: [
+          'Hermes · 구성 가능한 운영자 프레임워크: 팀이 제공자, 도구, 프로필과 실행 경계를 설계한다.',
+          'Meta Muse · 소비자 개인생활 위임: 공급사 등록 설명상 승인한 개인 앱 연결을 바탕으로 일상 과업을 이어서 처리한다.',
+          'Claude Duet · 능동형 업무 동반자: 공급사 등록 설명상 업무 신호와 장기 과업을 한 흐름으로 이어 간다.',
+        ],
+      },
+      {
+        heading: '강점과 운영상의 대가',
+        paragraphs: [
+          'Hermes의 강점은 환경에 맞춘 조합이다. 공식 문서의 제공자 독립성, 스킬·메모리, 격리 프로필, 플러그인·MCP·사용자 도구는 팀이 데이터 경로와 도구 권한을 세밀하게 설계할 여지를 준다. 대가는 운영자가 연결, 비밀정보, 권한, 프로필 격리와 검토 흐름을 직접 책임져야 한다는 점이다. 자동화 범위와 사람의 승인 경계는 제품 기본값이 아니라 배포·운영 설계로 명시해야 한다.',
+          'Meta Muse는 공급사 등록 설명상 개인 앱 연결을 한곳에서 활용해 조사·비교·조율·예약을 이어 가고, 앱을 닫은 뒤에도 작업을 계속하며 활동 로그를 남길 수 있다. 반면 이메일·캘린더·소셜·건강·금융 연결은 데이터 범위와 연결 권한을 사용자가 이해하고 승인해야 하는 영역이다. Meta는 결과가 부정확하거나 예상과 다를 수 있으므로 사용자의 모니터링이 필요하다고 경고한다. 즉 위임의 편의와 함께 연결 범위 검토·활동 기록 확인·사람의 최종 점검이 남는다.',
+          'Claude Duet은 공급사 등록 설명상 Slack·업무 도구 신호, 리서치·문서 같은 장기 작업, 메모리·Skills·커넥터를 연결하고 클라우드 컴퓨터 또는 선택적 브라우저 인계를 쓴다. 민감한 메시지·결제 행동은 확인을 요청하지만, 일상적인 읽기·검색·초안 작성은 확인 없이 일어날 수 있다고 설명한다. 따라서 팀은 어떤 연결이 루틴 읽기·검색·초안을 허용하는지와 민감 행동의 확인 규칙을 별도로 검토해야 한다. 등록 정보는 Pro·Max·Ultra·Team 포함과 Enterprise의 영업 기반 초기 접근을 언급하지만, 요금·플랜·가용성은 바뀔 수 있다.',
+        ],
+        bullets: [
+          '연결 경계: 개인생활 데이터 연결(Muse), 업무 신호·커넥터(Duet), 팀이 구성한 도구·프로필(Hermes)의 범위를 각각 확인한다.',
+          '승인 경계: Muse의 사용자 모니터링 경고, Duet의 민감 행동 확인과 루틴 작업의 무확인 가능성, Hermes의 운영자 설계 책임을 구분한다.',
+          '운영 경계: 활동 기록·연결 권한·비밀정보·예외 처리와 사람에게 넘길 기준을 출시 전부터 문서화한다.',
+        ],
+      },
+      {
+        heading: '팀을 위한 선택 기준',
+        paragraphs: [
+          '선택은 “어느 모델이 더 똑똑한가”가 아니라 어떤 일을 어느 권한과 책임 구조에서 맡길 것인가의 문제다. 아래 세 질문에 답하면 제품의 자리와 운영 비용을 함께 비교할 수 있다.',
+        ],
+        bullets: [
+          '1. 개인의 생활 과업을 연결해 조사·조율·예약까지 이어야 하는가, 아니면 팀의 업무 신호와 장기 작업을 이어야 하는가, 혹은 우리 환경에 맞는 에이전트 운영 기반을 직접 구성해야 하는가?',
+          '2. 어떤 데이터·플랫폼 연결을 허용할 것인가? 연결 목적, 최소 권한, 활동 기록, 해제·철회 경로를 사람이 이해하고 관리할 수 있는가?',
+          '3. 무엇을 사람의 승인으로 남길 것인가? 메시지·결제 같은 민감 행동뿐 아니라 외부 공유, 고위험 판단, 예상 밖 결과의 중단·복구 기준을 정했는가?',
+        ],
+      },
+      {
+        heading: '해석의 한계',
+        paragraphs: [
+          '이 글은 공식 App Store 등록과 Hermes 공식 문서를 읽은 제품 포지션 비교이며, 독립적인 성능·정확성·보안 검증 또는 벤치마크가 아니다. 공급사 설명은 각 제품이 의도한 기능과 운영 방식을 이해하는 출발점이지만, 실제 결과·보호 수준·조직 적합성을 보장하지 않는다.',
+          '기능, 커넥터, 플랜, 국가별 가용성, App Store 등록 내용은 변경될 수 있다. 특히 Claude Duet 등록에서 언급한 플랜 포함 및 Enterprise 초기 접근은 공급사 설명의 현재 표기일 뿐이며, 구매 또는 도입 판단 전에는 최신 공식 정보를 다시 확인해야 한다. 한국 App Store의 등록 확인도 독립적인 성능·보안 검증과 구별해 읽어야 한다.',
+        ],
+      },
+    ],
+    sources: [
+      { title: 'Meta Muse — 한국 App Store · Meta Platforms, Inc. · 앱 ID 6760173601', href: 'https://apps.apple.com/kr/app/meta-muse/id6760173601', access: '원문 확인' },
+      { title: 'Claude Duet by Anthropic — 한국 App Store · Anthropic PBC · 앱 ID 6803276000', href: 'https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000', access: '원문 확인' },
+      { title: 'Hermes Agent 공식 문서', href: 'https://hermes-agent.nousresearch.com/docs', access: '원문 확인' },
+    ],
+    prompts: [
+      'editorial abstract scene of three agent operating models, connected cards and human approval checkpoints, cobalt blue, soft coral, ivory, clean Korean technology magazine, no text --ar 16:9',
+      'minimal systems diagram of personal delegation, proactive work, and configurable agent framework, transparent blocks, calm light, refined editorial illustration, no logos, no text --ar 16:9',
     ],
   },
   {

@@ -259,7 +259,7 @@ export function PersonalAxReportPanel({ reportId, reportIds }: { reportId?: Pers
       const href = URL.createObjectURL(blob)
       const anchor = document.createElement('a')
       anchor.href = href
-      anchor.download = `personal-ax-${report.id}-2026-10.html`
+      anchor.download = `personal-ax-${report.id}-${report.id === 'agent-comparison-korea' ? '2026-12' : '2026-10'}.html`
       anchor.style.display = 'none'
       document.body.appendChild(anchor)
       anchor.click()
@@ -383,7 +383,7 @@ export function PersonalAxReportPanel({ reportId, reportIds }: { reportId?: Pers
               : '학생 개인정보와 자동 성적확정은 초기 파일럿 범위에서 제외하며, 교육자의 최종 승인권·수정 이력·예외 처리를 연구의 관찰 대상으로 둡니다.'
             : isThreadsContentReport
               ? '참여도 지표, 댓글, 도달은 분석에 포함하지 않았으며, 본문은 게시물 텍스트에서 확인되는 주제와 표현의 반복 패턴을 해석합니다.'
-              : '연구의 결과를 모든 제품·조직에 대한 효과로 일반화하지 않으며, 본문에서 연구 범위와 해석의 경계를 함께 표시합니다.'}
+              : report.evidenceNote ?? '연구의 결과를 모든 제품·조직에 대한 효과로 일반화하지 않으며, 본문에서 연구 범위와 해석의 경계를 함께 표시합니다.'}
           </p>
         </header>
 
