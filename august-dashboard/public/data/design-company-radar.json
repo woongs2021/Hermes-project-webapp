@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:00:00.000Z",
+  "generatedAt": "2026-12-11T00:00:00.000Z",
   "sourcePolicy": "공개된 공식 회사·디자인 조직 페이지와 독립 디자인 업계 자료를 우선 사용한 디자인 회사 레이더다. 순위는 기업 규모나 지역 적합도가 아니라 디자인사·문화적 영향력과 지속성, 국제적 동료·업계 인정, 대표 작업의 범위와 질, 현재의 영향력을 균형 있게 반영한 큐레이션 판단이다.",
   "items": [
     {
@@ -780,6 +780,46 @@
         "Brand strategy",
         "Creative direction",
         "Campaign",
+        "Independent agency"
+      ]
+    },
+    {
+      "id": "kr-paper-press",
+      "priorityRank": 41,
+      "name": "Paper Press",
+      "scope": "Korea",
+      "country": "South Korea",
+      "companyType": "design_studio",
+      "companyTypeKo": "그래픽·브랜드 디자인 스튜디오",
+      "designFocusKo": "브랜드 아이덴티티와 그래픽 시스템, 패키지·제품·출판·문화 프로젝트를 넘나드는 서울 기반 독립 디자인 스튜디오다.",
+      "whyNowKo": "공식 Work에서 아이덴티티가 캠페인·패키지·제품과 문화 콘텐츠로 이어지는 다매체 시스템 설계를 관찰할 수 있다.",
+      "rankRationaleKo": "국내 독립 스튜디오로서 그래픽 언어를 물성과 콘텐츠 접점까지 확장한 공식 포트폴리오가 있어, 브랜드 시스템의 실행 밀도를 학습할 후속 우선순위로 배치했다.",
+      "officialUrl": "https://paperpress.kr/",
+      "evidenceUrl": "https://paperpress.kr/works/graphic-identity/",
+      "tags": [
+        "Graphic identity",
+        "Branding",
+        "Packaging",
+        "Independent studio"
+      ]
+    },
+    {
+      "id": "global-anagrama",
+      "priorityRank": 42,
+      "name": "Anagrama",
+      "scope": "Global",
+      "country": "Mexico",
+      "companyType": "design_agency",
+      "companyTypeKo": "브랜드 인텔리전스·디자인 에이전시",
+      "designFocusKo": "브랜딩, 인터랙티브, 공간·아키텍처를 결합해 브랜드의 정체성과 경험을 설계하는 멕시코 기반 독립 에이전시다.",
+      "whyNowKo": "공식 프로젝트 아카이브에서 브랜드·인터랙티브·공간 작업을 한 환경 안에서 전개하는 방식을 비교할 수 있다.",
+      "rankRationaleKo": "독립 에이전시로서 브랜드와 디지털·공간 경험을 함께 다루는 공개 작업의 폭이 있어, 비영미권 디자인 언어와 시스템 확장을 학습할 후속 우선순위로 배치했다.",
+      "officialUrl": "https://anagrama.com/",
+      "evidenceUrl": "https://anagrama.com/",
+      "tags": [
+        "Branding",
+        "Interactive",
+        "Spatial design",
         "Independent agency"
       ]
     }
