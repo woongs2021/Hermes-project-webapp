@@ -100,6 +100,80 @@
           "publicSafe": true
         }
       ]
+    },
+    {
+      "week": "2026-W50",
+      "generatedAt": "2026-12-11T00:00:00.000Z",
+      "cases": [
+        {
+          "id": "2026-w50-fashionstyle-gemini-fashion-curation",
+          "region": "Korea",
+          "organization": "패션앤스타일",
+          "titleKo": "Gemini로 패션 이미지 맥락 분석과 개인화 큐레이션을 연결한 사례",
+          "sourceTitle": "패션앤스타일 우수사례",
+          "sourceUrl": "https://cloud.google.com/customers/intl/ko-kr/fashionstyle/?hl=ko",
+          "sourceName": "Google Cloud 고객 사례",
+          "sourceType": "official",
+          "publishedAt": "공개일 미상",
+          "workflowKo": "패션 이미지 분석 · 콘텐츠·상품 검색 · 개인화 큐레이션",
+          "whatChangedKo": "패션앤스타일은 Gemini로 패션 이미지의 디자인·소재·맥락을 분석하고, 패션·소셜·제휴 콘텐츠 데이터를 활용해 콘텐츠와 상품 검색 및 개인화 큐레이션을 연결했다고 공개했다.",
+          "evidenceKo": "Google Cloud 공개 고객 사례는 이미지 특성 분석, 약 200만 규모의 패션 데이터와 300만 개 소셜미디어 데이터 활용, 콘텐츠·상품 발견과 개인화 지점을 명시한다.",
+          "implicationKo": "커머스 AX는 이미지 인식 자체보다 콘텐츠 맥락과 상품 탐색을 연결해 이용자가 비교·발견하는 흐름을 설계하는 데서 운영 가치를 만들 수 있다.",
+          "claimBoundaryKo": "공급사 공개 고객 사례의 자체 설명이다. 추천 정확도, 매출, 이용자 만족도 또는 개인화 효과를 독립적으로 검증한 결과로 일반화하지 않는다.",
+          "publicSafe": true
+        },
+        {
+          "id": "2026-w50-lucasmeta-nyx-one-design-workflow",
+          "region": "Korea",
+          "organization": "루카스메타",
+          "titleKo": "생성형 이미지·영상 AI와 레이어 편집을 결합한 상업용 이미지 제작 사례",
+          "sourceTitle": "루카스메타 우수사례",
+          "sourceUrl": "https://cloud.google.com/customers/intl/ko-kr/lucasmeta/?hl=ko",
+          "sourceName": "Google Cloud 고객 사례",
+          "sourceType": "official",
+          "publishedAt": "공개일 미상",
+          "workflowKo": "상업용 이미지 제작 · 레이어 편집 · 보안 요건 대응",
+          "whatChangedKo": "루카스메타는 Google 생성형 이미지·영상 AI와 Flutter·Firebase를 결합한 닉스원에서 레이어 방식의 디자인 편집과 한국 리전·독립 테넌트 기반 보안 요건 대응을 제공한다고 공개했다.",
+          "evidenceKo": "Google Cloud 공개 고객 사례는 생성형 AI 기반 이미지 제작, 레이어 편집 환경, 한국 리전과 독립 테넌트 활용을 명시한다.",
+          "implicationKo": "디자인 AX는 생성 결과를 만드는 단계만이 아니라 현업 편집, 브랜드 요구사항, 보안 경계를 하나의 제작 흐름으로 묶을 때 실무 적용성을 높일 수 있다.",
+          "claimBoundaryKo": "공급사 공개 고객 사례의 자체 설명이다. 현장 소요 시간 단축이나 결과물 품질 향상 수치를 다른 조직의 성과로 일반화하지 않는다.",
+          "publicSafe": true
+        },
+        {
+          "id": "2026-w50-godaddy-daybreak-product-security",
+          "region": "Global",
+          "organization": "GoDaddy",
+          "titleKo": "제품 전달 과정에 AI 보조 보안 테스트를 통합한 사례",
+          "sourceTitle": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "sourceUrl": "https://openai.com/business/customer-stories/godaddy/",
+          "sourceName": "OpenAI 고객 사례",
+          "sourceType": "official",
+          "publishedAt": "2026-12-02",
+          "workflowKo": "코드 검토 · 취약점 분류 · 침투 테스트 · 레드팀 테스트",
+          "whatChangedKo": "GoDaddy는 OpenAI Daybreak 기반 AI 보조 침투 테스트를 신제품과 주요 개선의 전달 과정에 넣고, 개발자의 코드 검토·취약점 분류와 보안팀의 레드팀 테스트를 연결했다고 공개했다.",
+          "evidenceKo": "OpenAI 공개 고객 사례는 새 제품 또는 주요 개선마다의 보안 테스트 자동화, Daybreak Blue의 코드 검토·취약점 분류 지원, Daybreak Red의 공격자 관점 테스트를 명시한다.",
+          "implicationKo": "개발 AX는 생성 도구 도입에 그치지 않고 배포 전 보안 검토와 책임 주체별 검증 흐름에 AI를 배치하는 방식으로 확장될 수 있다.",
+          "claimBoundaryKo": "공급사 공개 고객 사례의 자체 설명이다. 보안 취약점 감소, 침해 방지 또는 모든 제품의 보안 수준 향상을 독립적으로 검증한 결과로 일반화하지 않는다.",
+          "publicSafe": true
+        },
+        {
+          "id": "2026-w50-ifood-remote-agents-platform",
+          "region": "Global",
+          "organization": "iFood",
+          "titleKo": "원격 코딩 에이전트 실행 결과를 merge request로 반환한 엔지니어링 플랫폼 사례",
+          "sourceTitle": "How iFood scales coding agents across 15,000 repositories",
+          "sourceUrl": "https://openai.com/business/customer-stories/ifood/",
+          "sourceName": "OpenAI 고객 사례",
+          "sourceType": "official",
+          "publishedAt": "2026-11-24",
+          "workflowKo": "원격 에이전트 실행 · 의존성 취약점 수정 · 코드 분석 · merge request 전달",
+          "whatChangedKo": "iFood는 엔지니어링 작업을 API 호출로 위임하고 원격 샌드박스에서 실행한 결과를 merge request로 반환하는 Remote Agents Platform을 운영하며, 보안 업무에서 취약 의존성 수정과 분석에 활용했다고 공개했다.",
+          "evidenceKo": "OpenAI 공개 고객 사례는 API 기반 작업 위임, 원격 샌드박스 실행, merge request 반환, 15,000개 이상 저장소에서의 보안·엔지니어링 작업 적용을 명시한다.",
+          "implicationKo": "대규모 개발 AX는 에이전트의 개별 성능보다 비동기 실행, 결과 검토, 변경사항 병합처럼 저장소 전반에서 반복 가능한 운영 인터페이스를 만드는 데서 확장성을 얻을 수 있다.",
+          "claimBoundaryKo": "공급사 공개 고객 사례의 자체 설명이다. 저장소 수, 실행 수, 평균 비용 또는 취약점 수정 증가 수치를 독립적으로 검증한 결과로 일반화하지 않는다.",
+          "publicSafe": true
+        }
+      ]
     }
   ]
 }
