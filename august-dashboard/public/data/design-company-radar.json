@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T01:00:00.000Z",
+  "generatedAt": "2026-12-13T01:10:20.000Z",
   "sourcePolicy": "공개된 공식 회사·디자인 조직 페이지와 독립 디자인 업계 자료를 우선 사용한 디자인 회사 레이더다. 순위는 기업 규모나 지역 적합도가 아니라 디자인사·문화적 영향력과 지속성, 국제적 동료·업계 인정, 대표 작업의 범위와 질, 현재의 영향력을 균형 있게 반영한 큐레이션 판단이다.",
   "items": [
     {
@@ -841,6 +841,46 @@
         "Graphic design",
         "Typography",
         "Independent agency"
+      ]
+    },
+    {
+      "id": "kr-labotory",
+      "priorityRank": 44,
+      "name": "LABOTORY",
+      "scope": "Korea",
+      "country": "South Korea",
+      "companyType": "design_studio",
+      "companyTypeKo": "브랜드·공간 디자인 스튜디오",
+      "designFocusKo": "브랜드와 공간을 하나의 디렉터 체계로 연결해 리테일·호스피탈리티·전시 접점의 경험을 설계하는 한국 디자인 스튜디오다.",
+      "whyNowKo": "공식 사이트가 ‘Brand × Space One Director System’과 프로젝트를 함께 공개해, 브랜드 서사가 물리적 동선·재료·서비스 장면으로 이어지는 방식을 비교하기 좋다.",
+      "rankRationaleKo": "공식 포트폴리오에서 브랜드와 공간을 분리하지 않고 운영하는 실무 범위를 확인할 수 있어, 브랜드 시스템의 오프라인 경험 확장 학습을 위한 후속 우선순위로 배치했다.",
+      "officialUrl": "https://labotory.com/",
+      "evidenceUrl": "https://labotory.com/",
+      "tags": [
+        "Brand experience",
+        "Spatial design",
+        "Retail",
+        "Independent studio"
+      ]
+    },
+    {
+      "id": "global-spin-studio",
+      "priorityRank": 45,
+      "name": "SPIN Studio",
+      "scope": "Global",
+      "country": "United Kingdom",
+      "companyType": "design_agency",
+      "companyTypeKo": "독립 그래픽·브랜드 디자인 스튜디오",
+      "designFocusKo": "런던 기반의 독립 스튜디오로, 그래픽 디자인과 타이포그래피를 중심으로 브랜드의 시각 언어와 문화적 표현을 설계한다.",
+      "whyNowKo": "공식 소개와 프로젝트 아카이브를 통해, 강한 에디토리얼·타이포그래피 감각을 브랜드 시스템과 디지털 접점에 적용하는 방식을 관찰할 수 있다.",
+      "rankRationaleKo": "독립 스튜디오의 일관된 그래픽 언어와 공개 작업 축적을 확인할 수 있어, 절제된 시각 아이덴티티와 문화적 브랜드 표현을 학습하는 후속 우선순위로 배치했다.",
+      "officialUrl": "https://spin.co.uk/",
+      "evidenceUrl": "https://spin.co.uk/about",
+      "tags": [
+        "Graphic design",
+        "Typography",
+        "Brand identity",
+        "Independent studio"
       ]
     }
   ]
