@@ -9956,6 +9956,63 @@
   border-left: 2px solid color-mix(in srgb, var(--primary) 36%, var(--stroke));
 }
 
+/* Agent comparison: factual status labels without score or rank treatment. */
+.agent-comparison { max-width: none; margin-top: 24px; }
+.agent-comparison h4 { margin-bottom: 10px; }
+.agent-comparison-note {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border-left: 2px solid color-mix(in srgb, var(--primary) 36%, var(--stroke));
+  background: color-mix(in srgb, var(--primary) 3%, var(--surface));
+  font-size: 0.8rem;
+  line-height: 1.65;
+}
+.agent-comparison-table-scroll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  border: 1px solid color-mix(in srgb, var(--primary) 16%, var(--stroke));
+  border-radius: 12px;
+}
+.agent-comparison table { width: 100%; min-width: 900px; border-collapse: collapse; font-size: 0.78rem; }
+.agent-comparison caption { padding: 11px 12px; color: var(--ink); text-align: left; font-weight: 750; }
+.agent-comparison th,
+.agent-comparison td { padding: 12px; border: 1px solid color-mix(in srgb, var(--primary) 13%, var(--stroke)); text-align: left; vertical-align: top; }
+.agent-comparison thead th,
+.agent-comparison tbody th { color: var(--ink); background: color-mix(in srgb, var(--primary) 5%, var(--surface)); font-weight: 750; }
+.agent-comparison tbody th { width: 19%; }
+.agent-comparison td { min-width: 170px; }
+.agent-comparison td p,
+.agent-comparison-cards dd p { margin: 0 0 8px; font-size: inherit; line-height: 1.6; }
+.agent-comparison-status {
+  display: inline-block;
+  padding: 2px 7px;
+  border: 1px solid color-mix(in srgb, var(--primary) 28%, var(--stroke));
+  border-radius: 999px;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--primary) 6%, var(--surface));
+  font-size: 0.71rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.agent-comparison-scroll-hint,
+.agent-comparison-cards { display: none; }
+
+@media (min-width: 640px) and (max-width: 959px) {
+  .agent-comparison-scroll-hint { display: block; margin: 0 0 7px; color: var(--muted-ink); font-size: 0.76rem; font-weight: 700; }
+}
+
+@media (max-width: 639px) {
+  .agent-comparison-table-layout { display: none; }
+  .agent-comparison-cards { display: grid; gap: 12px; }
+  .agent-comparison-cards article { padding: 14px; border: 1px solid color-mix(in srgb, var(--primary) 16%, var(--stroke)); border-radius: 12px; background: color-mix(in srgb, var(--primary) 2%, var(--surface)); }
+  .agent-comparison-cards h5 { margin: 0 0 12px; color: var(--ink); font-size: 0.95rem; }
+  .agent-comparison-cards dl { display: grid; gap: 11px; margin: 0; }
+  .agent-comparison-cards dl > div { padding-top: 11px; border-top: 1px solid color-mix(in srgb, var(--primary) 12%, var(--stroke)); }
+  .agent-comparison-cards dl > div:first-child { padding-top: 0; border-top: 0; }
+  .agent-comparison-cards dt { color: var(--ink); font-size: 0.75rem; font-weight: 750; }
+  .agent-comparison-cards dd { margin: 5px 0 0; }
+}
+
 .personal-ax-report-section,
 .personal-ax-report-sources,
 .personal-ax-report-prompts {

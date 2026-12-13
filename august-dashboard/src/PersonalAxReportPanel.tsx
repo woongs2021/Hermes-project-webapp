@@ -232,6 +232,93 @@ function DesignerAiMarketTimeline({ timeline }: { timeline: NonNullable<Personal
   )
 }
 
+const agentComparisonProducts = ['Hermes', 'Meta Muse', 'Claude Duet', 'OpenAI dots'] as const
+
+const agentComparisonRows = [
+  {
+    label: '공개된 성격 / 초점',
+    cells: [
+      { text: '오픈소스·설정 가능한 에이전트 프레임워크.', status: '확인됨' },
+      { text: '개인 생활 위임.', status: '확인됨' },
+      { text: '능동적으로 돕는 업무 동반자.', status: '확인됨' },
+      { text: '상시 작동 에이전트.', status: '확인됨' },
+    ],
+  },
+  {
+    label: '공개적으로 언급된 대화 접점',
+    cells: [
+      { text: 'Telegram · Slack · Discord · WhatsApp · Signal · 이메일 · Matrix', status: '확인됨' },
+      { text: '특정 대화 서비스는 공개 근거에서 확인되지 않음.', status: '목록 미확인' },
+      { text: 'Slack 및 업무 도구 신호.', status: '확인됨' },
+      { text: 'ChatGPT · Slack · Teams', status: '확인됨' },
+    ],
+  },
+  {
+    label: '공개적으로 확인된 연결·운영 근거',
+    cells: [
+      { text: '공개 게이트웨이 채널을 설정해 연결하는 구조.', status: '확인됨' },
+      { text: '사용자 승인 기반: 이메일·캘린더·소셜·건강·금융 앱 범주.', status: '범주 확인' },
+      { text: '메모리 · Skills · 커넥터와 업무 도구 신호.', status: '범주 확인' },
+      { text: 'OpenAI 플러그인 생태계의 4,000+ 앱 연결 기반.', status: '범주 확인' },
+    ],
+  },
+  {
+    label: '이번 보고서에서 확정하지 않는 범위',
+    cells: [
+      { text: '위 채널 외 서비스·구성별 범위는 이 표에서 판단하지 않음.', status: '목록 미확인' },
+      { text: '개별 연결 서비스 목록은 확인되지 않음.', status: '목록 미확인' },
+      { text: '전체 커넥터 목록은 확인되지 않음.', status: '목록 미확인' },
+      { text: '전체 앱 목록 및 한국 제공 여부는 확인되지 않음.', status: '목록·지역 미확인' },
+    ],
+  },
+] as const
+
+function AgentComparisonTable() {
+  return (
+    <section className="agent-comparison" aria-labelledby="agent-comparison-title">
+      <h4 id="agent-comparison-title">공개 근거 기반 에이전트 비교</h4>
+      <p className="agent-comparison-note">읽는 법: 이 표는 공개적으로 확인된 항목만 기록합니다. 어떤 서비스나 기능이 적혀 있지 않다는 사실은 미지원·불가·금지를 의미하지 않습니다.</p>
+
+      <div className="agent-comparison-table-layout">
+        <p className="agent-comparison-scroll-hint">좌우로 밀어 더 보기</p>
+        <div className="agent-comparison-table-scroll">
+          <table>
+            <caption>공개 근거 기반 에이전트 비교</caption>
+            <thead>
+              <tr>
+                <th scope="col">비교 항목</th>
+                {agentComparisonProducts.map((product) => <th scope="col" key={product}>{product}</th>)}
+              </tr>
+            </thead>
+            <tbody>
+              {agentComparisonRows.map((row) => (
+                <tr key={row.label}>
+                  <th scope="row">{row.label}</th>
+                  {row.cells.map((cell, index) => <td key={`${row.label}-${agentComparisonProducts[index]}`}><p>{cell.text}</p><span className="agent-comparison-status">{cell.status}</span></td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div className="agent-comparison-cards">
+        {agentComparisonProducts.map((product, productIndex) => (
+          <article key={product}>
+            <h5>{product}</h5>
+            <dl>
+              {agentComparisonRows.map((row) => {
+                const cell = row.cells[productIndex]
+                return <div key={row.label}><dt>{row.label}</dt><dd><p>{cell.text}</p><span className="agent-comparison-status">{cell.status}</span></dd></div>
+              })}
+            </dl>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
 export function PersonalAxReportPanel({ reportId, reportIds }: { reportId?: PersonalAxReportId; reportIds?: PersonalAxReportId[] }) {
   const visibleReports = reportIds
     ? reportIds.map((id) => personalAxReports.find((item) => item.id === id)).filter((item): item is PersonalAxReport => Boolean(item))
@@ -365,6 +452,7 @@ export function PersonalAxReportPanel({ reportId, reportIds }: { reportId?: Pers
           <p className="card-kicker">{report.eyebrow}</p>
           <h3>{report.title}</h3>
           <p className="personal-ax-report-dek">{report.dek}</p>
+          {report.id === 'agent-comparison-korea' ? <AgentComparisonTable /> : null}
           <p className="personal-ax-report-byline">{isDissertationReport
             ? isLearnerDissertation
               ? '이 글은 학습자용 개인화 교육 에이전트를 실제로 설계하고 검증하기 위한 연구 메모입니다. 아직 결론이 아니라, 어떤 학습 경험과 통제권을 확인해야 하는지부터 차근히 정리했습니다.'
