@@ -762,7 +762,7 @@ export const personalAxReports: PersonalAxReport[] = [
   {
     id: 'agent-comparison-korea',
     label: '에이전트 비교',
-    eyebrow: 'Product-position comparison · Korea App Store listings checked 2026-12-08',
+    eyebrow: 'Product-position comparison · Korea App Store listings and official product pages checked 2026-12-13',
     title: '능동형 에이전트 4종: 무엇을 맡기고, 어디에서 사람이 남아야 하나',
     dek: 'Hermes, Meta Muse, Claude Duet, OpenAI dots를 모델 지능의 우열이 아니라 맡길 일과 운영 방식, 연결 범위와 사람의 승인 지점으로 비교한다.',
     heroImage: 'assets/personal-ax-reports/ax-trends-cubes-hero.jpg',
