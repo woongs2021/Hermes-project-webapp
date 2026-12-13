@@ -10001,6 +10001,14 @@
   .agent-comparison-scroll-hint { display: block; margin: 0 0 7px; color: var(--muted-ink); font-size: 0.76rem; font-weight: 700; }
 }
 
+@media (min-width: 960px) {
+  /* Let this data-dense table use the report's desktop measure without widening other reports. */
+  .personal-ax-report-shell:has(.agent-comparison) { width: min(calc(100% - 32px), 1240px); }
+  .personal-ax-report-article:has(.agent-comparison) header { max-width: none; }
+  .agent-comparison table { min-width: 0; table-layout: fixed; }
+  .agent-comparison td { min-width: 0; overflow-wrap: anywhere; }
+}
+
 @media (max-width: 639px) {
   .agent-comparison-table-layout { display: none; }
   .agent-comparison-cards { display: grid; gap: 12px; }
