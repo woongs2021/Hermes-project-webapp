@@ -802,6 +802,21 @@ export const personalAxReports: PersonalAxReport[] = [
         ],
       },
       {
+        heading: '연결 플랫폼과 공개 확인 범위',
+        paragraphs: [
+          '여기서 연결 플랫폼은 공급사가 제품 기능으로 공개한 채널·앱 연결을 뜻하며, 상업적 제휴나 데이터 공유 보증을 뜻하지 않는다. “금지된 플랫폼”은 법적·윤리적 금지가 아니라 공식 문서가 명시한 비지원·제외에만 쓴다. 공개 목록에 없다는 사실만으로 금지라고 단정하지 않는다.',
+          'Hermes는 공식 문서에서 Telegram, Discord, Slack, WhatsApp, Signal, Email, SMS, Matrix, Mattermost, Home Assistant, DingTalk, Feishu, WeCom, BlueBubbles, Weixin, API Server, Webhooks를 게이트웨이 연결 대상으로 열거한다. 이는 기본 활성화나 상업적 제휴를 뜻하지 않으며, 실제 사용 채널·권한·도구는 팀이 구성하고 승인해야 한다. 공식 문서에는 플랫폼별 완전한 비지원·금지 목록이 없다.',
+          'Meta Muse의 한국 App Store 설명은 사용자가 승인한 이메일·캘린더·소셜·건강·금융 앱 연결을 언급하지만, 연결 가능한 제3자 서비스의 완전한 이름 목록이나 비지원 플랫폼 목록은 공개하지 않는다. 따라서 이 리포트는 특정 메신저·소셜 서비스가 연결되거나 금지된다고 확대 해석하지 않는다.',
+          'Claude Duet의 한국 App Store 설명은 Slack 등 업무 도구 신호와 메모리·Skills·커넥터를 언급하지만, 커넥터 전체 목록과 비지원 플랫폼 목록을 공개하지 않는다. 따라서 Slack 외의 특정 업무 서비스 연결을 단정하지 않으며, 이 명칭을 Google의 과거 Duet AI 또는 다른 Claude 제품의 커넥터와 혼동하지 않는다.',
+        ],
+        bullets: [
+          'Hermes · 공식 문서상 다중 채널 게이트웨이: 실제 연결·권한·승인 규칙은 팀이 구성한다.',
+          'Meta Muse · 승인한 개인 앱 범주만 공개 확인: 특정 서비스명과 비지원 목록은 공개 확인되지 않는다.',
+          'Claude Duet · Slack과 일반 업무 도구 신호만 공개 확인: 커넥터 전체와 비지원 목록은 공개 확인되지 않는다.',
+          '공통 원칙 · 공개 확인되지 않은 연결은 “금지”가 아니라 “확인되지 않음”으로 표기하고, 도입 전 최신 공급사 문서와 권한 화면을 재확인한다.',
+        ],
+      },
+      {
         heading: '팀을 위한 선택 기준과 우리의 답',
         paragraphs: [
           '이 팀의 기본 운영 에이전트로는 Hermes를 선택한다. 우열의 판정이 아니라 현재의 일하는 방식에 맞춘 판단이다. Chris의 팀은 리서치, 디자인 판단, 기획, 구현, 검증을 역할별로 나누고 Telegram·Slack·웹앱·자동화 루프를 하나의 작업 흐름으로 연결한다. 이 환경에서는 제공자, 도구, 프로필, 권한과 승인 경계를 팀이 직접 조정할 수 있는 Hermes가 가장 사용하기 좋다.',
@@ -828,6 +843,7 @@ export const personalAxReports: PersonalAxReport[] = [
       { title: 'Meta Muse — 한국 App Store · Meta Platforms, Inc. · 앱 ID 6760173601', href: 'https://apps.apple.com/kr/app/meta-muse/id6760173601', access: '원문 확인' },
       { title: 'Claude Duet by Anthropic — 한국 App Store · Anthropic PBC · 앱 ID 6803276000', href: 'https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000', access: '원문 확인' },
       { title: 'Hermes Agent 공식 문서', href: 'https://hermes-agent.nousresearch.com/docs', access: '원문 확인' },
+      { title: 'Hermes Agent 메시징 플랫폼 문서', href: 'https://hermes-agent.nousresearch.com/docs/user-guide/messaging/', access: '원문 확인' },
     ],
     prompts: [
       'editorial abstract scene of three agent operating models, connected cards and human approval checkpoints, cobalt blue, soft coral, ivory, clean Korean technology magazine, no text --ar 16:9',
