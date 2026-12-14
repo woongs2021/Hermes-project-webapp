@@ -765,8 +765,8 @@ export const personalAxReports: PersonalAxReport[] = [
     eyebrow: 'Product-position comparison · Korea App Store listings and official product pages checked 2026-12-13',
     title: '능동형 에이전트 4종: 무엇을 맡기고, 어디에서 사람이 남아야 하나',
     dek: 'Hermes, Meta Muse, Claude Duet, OpenAI dots를 모델 지능의 우열이 아니라 맡길 일과 운영 방식, 연결 범위와 사람의 승인 지점으로 비교한다.',
-    heroImage: 'assets/personal-ax-reports/ax-trends-cubes-hero.jpg',
-    heroAlt: '반투명한 입체 큐브가 연결된 추상 이미지.',
+    heroImage: 'assets/personal-ax-reports/agent-comparison-korea-hero.jpg',
+    heroAlt: '능동형 AI 에이전트 비교 보고서를 위한 제공 이미지.',
     evidenceNote: '이 비교는 공식 제품 페이지·한국 App Store 등록 정보와 공식 Hermes 문서를 바탕으로 한 제품 포지션 비교입니다. 독립적인 성능 또는 보안 벤치마크가 아닙니다.',
     sections: [
       {
@@ -855,10 +855,6 @@ export const personalAxReports: PersonalAxReport[] = [
       { title: 'Hermes Agent 공식 문서', href: 'https://hermes-agent.nousresearch.com/docs', access: '원문 확인' },
       { title: 'Hermes Agent 메시징 플랫폼 문서', href: 'https://hermes-agent.nousresearch.com/docs/user-guide/messaging/', access: '원문 확인' },
       { title: 'OpenAI dots 공식 제품 발표', href: 'https://openai.com/ko-KR/index/introducing-dots/', access: '원문 확인' },
-    ],
-    prompts: [
-      'editorial abstract scene of three agent operating models, connected cards and human approval checkpoints, cobalt blue, soft coral, ivory, clean Korean technology magazine, no text --ar 16:9',
-      'minimal systems diagram of personal delegation, proactive work, and configurable agent framework, transparent blocks, calm light, refined editorial illustration, no logos, no text --ar 16:9',
     ],
   },
   {
