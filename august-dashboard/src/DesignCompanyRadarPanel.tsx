@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import './design-radar-report.css'
 
 type RadarScope = 'Korea' | 'Global'
 type RadarFilter = 'all' | RadarScope
@@ -34,13 +35,33 @@ const sections = [
 
 function Report({ items }: { items:Item[] }) {
   const korea = items.filter((item) => item.scope === 'Korea').length
-  return <article className="design-radar-report" aria-labelledby="design-radar-report-title">
-    <header className="design-radar-report-hero"><p className="card-kicker">Official-source field report · 2026.12.15</p><h3 id="design-radar-report-title">디자인 레이더 2026: 공식 웹사이트에서 읽는 47개의 현재 신호</h3><p>독립 스튜디오, 인하우스 제품 조직, 한국 기반 실천의 공식 포트폴리오를 같은 기준으로 읽었다. 브랜드는 경험 체계로 넓어지고, 모션·코드·공간은 그래픽의 경계를 다시 그린다. 다만 접근 가능한 공식 페이지에서 확인된 사실만 기록했다.</p></header>
-    <aside className="design-radar-method"><p><strong>범위·방법</strong> Design Radar의 47개 조직 공식 URL과 동일 조직의 지정 Work·Journal·채용 페이지만 검토했다. 외부 기사, 수상, 검색 결과는 근거로 쓰지 않았다.</p><p><strong>접근일</strong> 2026-12-15 · <strong>‘현재’</strong>는 해당일 첫 화면 또는 지정 페이지에 노출된 항목을 뜻한다. 게시 연도가 없으면 최신성을 단정하지 않는다.</p><p><strong>표본의 결</strong> 한국 기반 {korea}개와 글로벌 조직을 함께 보되, 독립 스튜디오·에이전시와 인하우스/제품 조직을 같은 범주로 환원하지 않는다.</p></aside>
-    <nav className="design-radar-report-nav" aria-label="보고서 목차">{sections.map(([title], i) => <a key={title} href={`#design-radar-section-${i + 1}`}>{String(i + 1).padStart(2, '0')}</a>)}<a href="#design-radar-ledger">장부</a></nav>
-    <div className="design-radar-report-body">{sections.map(([title, body, reading], i) => <section id={`design-radar-section-${i + 1}`} key={title}><p className="design-radar-section-number">0{i + 1}</p><h4>{title}</h4><p>{body}</p>{reading ? <p className="design-radar-reading">읽기: {reading}</p> : null}</section>)}</div>
-    <aside className="design-radar-limitations"><h4>한계와 접근 경계</h4><p>연결 오류: IDEO, Airbnb Design, NAVER Design, Ahn Graphics, DesignStudio, fnt, Workroom, SWNA, Uncommon. 접근 제한(403): MMMG, Motto, Sandoll 법인 사이트. Hyundai의 지정 Design Journal 경로는 404였다. Samsung Design, Workbyworks, Plus X, DixonBaxi, Anagrama, SPIN은 동적·시각 중심 페이지로 텍스트 검증이 제한됐다.</p><p>접근 불가·본문 제한은 작업의 부재가 아니다. 로그인/우회, 외부 기사·수상·SNS, 이미지 미학의 주관적 판정, 성과·매출·시장 점유율·환경 성과의 검증은 이 보고서 범위 밖이다.</p></aside>
-    <details className="design-radar-ledger" id="design-radar-ledger"><summary><span>부록 · 공식 출처 장부</span><strong>47개 조직의 공식 링크와 레이더 분류 보기</strong></summary><p>각 링크는 2026-12-15에 검토한 공식 페이지 또는 해당 조직의 지정 근거 페이지다.</p><ol>{items.map((item) => <li key={item.id}><span><b>{item.name}</b> <em>{item.scope === 'Korea' ? '한국' : '글로벌'} · {item.companyTypeKo}</em></span><span>{official(item.officialUrl, '공식 페이지')} {item.evidenceUrl !== item.officialUrl ? official(item.evidenceUrl, '지정 근거') : null}</span></li>)}</ol><p className="design-radar-ledger-count">총 {items.length}개 조직 · 한국 기반 {korea}개</p></details>
+  return <article className="personal-ax-report-article design-radar-report" aria-labelledby="design-radar-report-title">
+    <header>
+      <p className="card-kicker">Design Radar · Official-source field report · 2026.12.15</p>
+      <h3 id="design-radar-report-title">디자인 레이더 2026</h3>
+      <p className="personal-ax-report-dek">47개 조직의 공식 웹사이트에서만 읽은, 지금 디자인 실천이 넓어지는 여섯 가지 방향</p>
+      <p className="personal-ax-report-byline">이 보고서는 독립 스튜디오·에이전시, 인하우스 제품 조직, 한국 기반 실천의 공식 포트폴리오와 지정 페이지를 같은 기준으로 읽은 현장 메모야. 브랜드가 어떤 언어와 결과물로 자신을 설명하는지 살피되, 공개 페이지 밖의 운영이나 성과를 추정하지 않았어.</p>
+      <p className="personal-ax-report-note"><strong>조사 범위</strong> 공식 URL과 동일 조직의 Work·Journal·채용 페이지 · <strong>접근일</strong> 2026-12-15 · 한국 기반 {korea}개를 포함한 {items.length}개 조직. ‘현재’는 해당일 공개 페이지에서 확인된 항목만 뜻해.</p>
+    </header>
+
+    {sections.map(([title, body, reading], i) => <section className="personal-ax-report-section design-radar-report-section" id={`design-radar-section-${i + 1}`} key={title}>
+      <p className="card-kicker">Observation {String(i + 1).padStart(2, '0')}</p>
+      <h4>{title}</h4>
+      <p>{body}</p>
+      {reading ? <details className="personal-ax-report-more" open><summary>해석의 경계</summary><p>{reading}</p></details> : null}
+    </section>)}
+
+    <section className="personal-ax-report-section design-radar-report-limitations">
+      <p className="card-kicker">Scope & limitations</p><h4>확인하지 않은 것까지 결론으로 만들지 않는다</h4>
+      <p>연결 오류: IDEO, Airbnb Design, NAVER Design, Ahn Graphics, DesignStudio, fnt, Workroom, SWNA, Uncommon. 접근 제한(403): MMMG, Motto, Sandoll 법인 사이트. Hyundai의 지정 Design Journal 경로는 404였다. Samsung Design, Workbyworks, Plus X, DixonBaxi, Anagrama, SPIN은 동적·시각 중심 페이지로 텍스트 검증이 제한됐다.</p>
+      <details className="personal-ax-report-more"><summary>이 보고서가 다루지 않는 것</summary><p>접근 불가·본문 제한은 작업의 부재가 아니다. 로그인·우회, 외부 기사·수상·SNS, 이미지 미학의 주관적 판정, 성과·매출·시장 점유율·환경 성과 검증은 이 범위 밖이다.</p></details>
+    </section>
+
+    <section className="personal-ax-report-sources design-radar-report-sources">
+      <p className="card-kicker">Cited official sources</p><h4>공식 출처와 확인 범위</h4>
+      <p>본문 링크는 각 관찰에 직접 연결된 공식 페이지다. 전체 표본과 레이더 분류는 아래 부록에서 확인할 수 있어.</p>
+      <details className="design-radar-ledger" id="design-radar-ledger"><summary>부록 열기 · {items.length}개 조직의 공식 출처 장부</summary><ol>{items.map((item) => <li key={item.id}><b>{item.name}</b><span>{item.scope === 'Korea' ? '한국' : '글로벌'} · {item.companyTypeKo} · {official(item.officialUrl, '공식 페이지')} {item.evidenceUrl !== item.officialUrl ? official(item.evidenceUrl, '지정 근거') : null}</span></li>)}</ol><p className="design-radar-ledger-count">총 {items.length}개 조직 · 한국 기반 {korea}개</p></details>
+    </section>
   </article>
 }
 

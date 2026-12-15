@@ -1,0 +1,45 @@
+/* Design Radar official report: shares Personal AX editorial reading surface. */
+.design-radar-report.personal-ax-report-article {
+  display: block;
+  width: min(100%, 900px);
+  margin: 24px auto 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.design-radar-report.personal-ax-report-article > header,
+.design-radar-report .personal-ax-report-section,
+.design-radar-report .personal-ax-report-sources {
+  width: min(100%, 760px);
+  min-width: 0;
+  margin-right: auto;
+  margin-left: auto;
+}
+.design-radar-report.personal-ax-report-article h3 {
+  font-size: clamp(1.65rem, 3vw, 2.45rem);
+  line-height: 1.16;
+}
+.design-radar-report .personal-ax-report-dek { max-width: 650px; }
+.design-radar-report .design-radar-report-section { padding-top: 30px; }
+.design-radar-report .design-radar-report-section + .design-radar-report-section { border-top: 1px solid var(--stroke); }
+.design-radar-report .design-radar-report-section .card-kicker { margin-bottom: 8px; }
+.design-radar-report .personal-ax-report-more { min-width: 0; }
+.design-radar-report .design-radar-report-limitations { border-left: 3px solid #a65a36; padding-left: 20px; }
+.design-radar-report .design-radar-report-sources { margin-top: 34px; }
+.design-radar-report .design-radar-ledger { margin-top: 18px; }
+.design-radar-report .design-radar-ledger summary { display: block; padding: 16px 18px; font-weight: 700; }
+.design-radar-report .design-radar-ledger ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--stroke); }
+.design-radar-report .design-radar-ledger li { display: grid; gap: 6px; min-width: 0; padding: 14px 16px; border-bottom: 1px solid var(--stroke); color: var(--muted-ink); font-size: .8rem; line-height: 1.6; }
+.design-radar-report .design-radar-ledger li:nth-child(odd) { border-right: 1px solid var(--stroke); }
+.design-radar-report .design-radar-ledger li > span { min-width: 0; overflow-wrap: anywhere; }
+.design-radar-report .design-radar-ledger-count { padding: 16px; }
+@media (max-width: 760px) {
+  .design-radar-report.personal-ax-report-article { width: 100%; margin-top: 18px; }
+  .design-radar-report .design-radar-ledger ol { grid-template-columns: 1fr; }
+  .design-radar-report .design-radar-ledger li:nth-child(odd) { border-right: 0; }
+}
+@media (max-width: 640px) {
+  .design-radar-report.personal-ax-report-article h3 { font-size: 1.45rem; line-height: 1.25; }
+  .design-radar-report .design-radar-report-limitations { padding-left: 14px; }
+  .design-radar-report .design-radar-ledger summary,
+  .design-radar-report .design-radar-ledger li { padding-right: 14px; padding-left: 14px; }
+}
