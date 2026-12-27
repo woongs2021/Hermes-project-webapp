@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T01:10:47.358Z",
+  "generatedAt": "2026-12-27T01:09:10Z",
   "sourcePolicy": "공개된 공식 회사·디자인 조직 페이지와 독립 디자인 업계 자료를 우선 사용한 디자인 회사 레이더다. 순위는 기업 규모나 지역 적합도가 아니라 디자인사·문화적 영향력과 지속성, 국제적 동료·업계 인정, 대표 작업의 범위와 질, 현재의 영향력을 균형 있게 반영한 큐레이션 판단이다.",
   "items": [
     {
@@ -940,6 +940,26 @@
         "Brand strategy",
         "Brand identity",
         "Communication design",
+        "Independent agency"
+      ]
+    },
+    {
+      "id": "global-mother-design",
+      "priorityRank": 49,
+      "name": "Mother Design",
+      "scope": "Global",
+      "country": "United Kingdom / United States",
+      "companyType": "design_agency",
+      "companyTypeKo": "독립 브랜드·디자인 에이전시",
+      "designFocusKo": "런던·뉴욕·로스앤젤레스 기반의 독립 디자인 에이전시로, 브랜드 전략·아키텍처·네이밍·시각·언어·사운드·패키지·디지털·고객 경험을 하나의 브랜드 세계로 설계한다.",
+      "whyNowKo": "공식 사이트가 시각 아이덴티티만이 아니라 언어·사운드·패키지·디지털·고객 경험을 함께 다룬다고 명시한다. 다감각적 브랜드 표현을 일관된 경험 체계로 연결하는 방법을 살피기 좋다.",
+      "rankRationaleKo": "공식 서비스 범위와 공개 작업이 전략부터 다채널 브랜드 경험까지의 연결을 뒷받침한다. 순위는 사업 성과가 아닌 Design DNA·브랜드 시스템·경험 설계 학습 우선순위다.",
+      "officialUrl": "https://www.motherdesign.com/",
+      "evidenceUrl": "https://www.motherdesign.com/",
+      "tags": [
+        "Brand strategy",
+        "Visual identity",
+        "Brand experience",
         "Independent agency"
       ]
     }
